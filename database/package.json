@@ -1,0 +1,5 @@
+{
+  "name": "base-database",
+  "private": true,
+  "type": "module"
+}
