@@ -1,0 +1,38 @@
+{
+  "name": "base-asistan",
+  "productName": "BASE Asistan",
+  "version": "1.0.0",
+  "description": "BASE çalışma kafesinin yapay zeka asistanı",
+  "author": "BASE",
+  "private": true,
+  "type": "module",
+  "main": "src/ana.js",
+  "scripts": {
+    "ac": "electron .",
+    "kurulum": "electron-builder --win nsis --publish never"
+  },
+  "build": {
+    "appId": "tr.base.asistan",
+    "productName": "BASE Asistan",
+    "files": [
+      "src/**/*",
+      "simge/simge.png"
+    ],
+    "directories": {
+      "output": "kurulum"
+    },
+    "win": {
+      "icon": "simge/simge.png"
+    },
+    "nsis": {
+      "artifactName": "BASE-Asistan-Kurulum.exe",
+      "language": "1055",
+      "createDesktopShortcut": "always",
+      "shortcutName": "BASE Asistan"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}
