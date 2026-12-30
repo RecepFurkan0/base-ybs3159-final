@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rezervasyon | BASE</title>
+  <meta name="description" content="BASE'te yerini ayırt. 7/24 açığız: FOCUS masası, PODS kabini ya da MEET odası seç, gününü ve dilimini belirle.">
+  <link rel="alternate" hreflang="tr" href="rezervasyon.html">
+  <link rel="alternate" hreflang="en" href="en/reservation.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/damla.js" defer></script>
+  <script src="js/form.js" defer></script>
+  <script src="js/rez-araclar.js" defer></script>
+  <script src="js/fiyat.js" defer></script>
+  <script src="js/rezervasyon.js" defer></script>
+  <script src="js/alanlar-data.js" defer></script>
+  <script src="js/rez-bilgi.js" defer></script>
+  <script src="js/rez-kroki.js" defer></script>
+  <script src="js/asistan.js" defer></script>
+  <meta property="og:title" content="Rezervasyon | BASE">
+  <meta property="og:description" content="BASE'te yerini ayırt. 7/24 açığız: FOCUS masası, PODS kabini ya da MEET odası seç, gününü ve dilimini belirle.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://base-coworking-five.vercel.app/rezervasyon.html">
+  <meta property="og:image" content="https://base-coworking-five.vercel.app/assets/images/paylasim.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+</head>
+<body>
+  <a class="atla-baglanti" href="#icerik">İçeriğe geç</a>
+
+  <!-- Sayfa hedefi: ziyaretçinin alan, gün ve dilim seçip rezervasyonu tamamlaması. Kayıt sunucuya gider ve CRM'e düşer. -->
+  <!-- ortak:header:bas -->
+  <header class="site-ust">
+    <div class="kap site-ust__ic">
+      <a class="site-ust__logo" href="index.html">
+        <img src="assets/images/base-logo.webp" width="926" height="219" alt="BASE ana sayfa">
+      </a>
+      <button class="menu-dugme" id="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu" hidden>
+        <span class="menu-dugme__simge" aria-hidden="true"></span>
+        <span>Menü</span>
+      </button>
+      <div class="site-ust__panel" id="ana-menu">
+        <nav class="site-menu" aria-label="Ana menü">
+          <ul class="site-menu__liste" role="list">
+            <li><a class="site-menu__link" href="index.html">Ana Sayfa</a></li>
+            <li><a class="site-menu__link" href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a class="site-menu__link" href="alanlar.html">Alanlar</a></li>
+            <li><a class="site-menu__link" href="menu.html">Kafe Menüsü</a></li>
+            <li><a class="site-menu__link" href="topluluk.html">Topluluk ve Ekipler</a></li>
+            <li><a class="site-menu__link" href="galeri.html">Galeri</a></li>
+            <li><a class="site-menu__link" href="rezervasyon.html" aria-current="page">Rezervasyon</a></li>
+            <li><a class="site-menu__link" href="iletisim.html">İletişim</a></li>
+          </ul>
+        </nav>
+        <div class="site-ust__eylem">
+          <a class="site-ust__dil" href="en/reservation.html" hreflang="en" lang="en">English</a>
+          <a class="site-ust__cta" href="rezervasyon.html">Rezervasyon Yap</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ortak:header:son -->
+
+  <main id="icerik">
+    <div class="sayfa-bas">
+      <div class="kap">
+        <h1>Masanı ayırt.</h1>
+        <p class="sayfa-bas__giris">BASE 7/24 açık. Alanını, gününü ve saatini seç; geldiğinde yerin hazır olsun. Rezervasyonun varsa <a href="rezervasyonum.html">kodunla aç</a>.</p>
+      </div>
+    </div>
+
+    <section class="bolum rez" aria-labelledby="rez-form-baslik">
+      <div class="kap">
+        <h2 class="gorsel-gizli" id="rez-form-baslik">Rezervasyon formu</h2>
+        <noscript><p class="form__noscript">Rezervasyon için tarayıcında JavaScript açık olmalı.</p></noscript>
+        <form class="form" id="rezervasyon" novalidate>
+          <div class="form__ozet" id="rez-ozet" role="status" aria-live="polite"></div>
+
+          <fieldset class="form__alan form__alan--genis" id="alan-grup" aria-describedby="alan-hata">
+            <legend>Alan</legend>
+            <div class="rez-kroki" id="rez-kroki" hidden></div>
+            <p class="rez-kroki__durum" id="rez-kroki-durum" role="status" hidden></p>
+            <div class="secenekler secenekler--kart">
+              <div class="secenek-sar"><label class="secenek"><input type="radio" name="alan" value="kabin" required> <span><strong>PODS kabin</strong> Tek kişilik görüşme ve odak kabini, saatle.</span></label><button type="button" class="secenek__bilgi" data-bilgi="kabin" aria-label="PODS kabin: 3D model ve görseller" hidden><span aria-hidden="true">i</span></button></div>
+              <div class="secenek-sar"><label class="secenek"><input type="radio" name="alan" value="oda"> <span><strong>MEET odası</strong> 2, 4, 8 ya da 12 kişilik; toplantı ve proje çalışması, saatle.</span></label><button type="button" class="secenek__bilgi" data-bilgi="oda" aria-label="MEET odası: 3D model ve görseller" hidden><span aria-hidden="true">i</span></button></div>
+              <div class="secenek-sar"><label class="secenek"><input type="radio" name="alan" value="masa"> <span><strong>FOCUS masa</strong> Sessiz çalışma alanı; gün dilimiyle ya da özel saatle.</span></label><button type="button" class="secenek__bilgi" data-bilgi="masa" aria-label="FOCUS masa: 3D model ve görseller" hidden><span aria-hidden="true">i</span></button></div>
+            </div>
+            <p class="form__hata" id="alan-hata" hidden></p>
+          </fieldset>
+
+          <div class="form__alan">
+            <label for="tarih">Tarih</label>
+            <input id="tarih" name="tarih" type="date" required aria-describedby="tarih-hata">
+            <p class="form__hata" id="tarih-hata" hidden></p>
+          </div>
+
+          <div class="form__alan">
+            <label for="kisi">Kişi sayısı</label>
+            <select id="kisi" name="kisi" required aria-describedby="kisi-ipucu kisi-hata">
+              <option value="">Seç</option>
+              <option value="1">Yalnız ben</option>
+              <option value="2">2 kişi</option>
+              <option value="3">3 kişi</option>
+              <option value="4">4 kişi</option>
+              <option value="5">5 kişi</option>
+              <option value="6">6 kişi</option>
+              <option value="7">7 kişi</option>
+              <option value="8">8 kişi</option>
+              <option value="9">9 kişi</option>
+              <option value="10">10 kişi</option>
+              <option value="11">11 kişi</option>
+              <option value="12">12 kişi</option>
+            </select>
+            <p class="form__ipucu" id="kisi-ipucu">12 kişiden kalabalıksanız <a href="iletisim.html">bize yazın</a>.</p>
+            <p class="form__hata" id="kisi-hata" hidden></p>
+          </div>
+
+          <fieldset class="form__alan form__alan--genis" id="dilim-grup" aria-describedby="dilim-hata">
+            <legend>Gün dilimi</legend>
+            <div class="secenekler secenekler--satir">
+              <label class="secenek"><input type="radio" name="dilim" value="sabah" required> <span>Sabah <small>06.00–12.00</small></span></label>
+              <label class="secenek"><input type="radio" name="dilim" value="ogleden-sonra"> <span>Öğleden sonra <small>12.00–18.00</small></span></label>
+              <label class="secenek"><input type="radio" name="dilim" value="aksam"> <span>Akşam <small>18.00–24.00</small></span></label>
+              <label class="secenek"><input type="radio" name="dilim" value="gece"> <span>Gece <small>00.00–06.00</small></span></label>
+              <label class="secenek"><input type="radio" name="dilim" value="ozel"> <span>Özel saat <small>Saatini sen seç</small></span></label>
+            </div>
+            <p class="form__hata" id="dilim-hata" hidden></p>
+          </fieldset>
+
+          <div class="form__alan--genis oda-saatleri" id="oda-saatleri" hidden>
+            <div class="form__alan">
+              <label for="baslangic">Başlangıç saati</label>
+              <select id="baslangic" name="baslangic" required aria-describedby="baslangic-hata">
+                <option value="">Seç</option>
+                <option value="0">00.00</option>
+                <option value="1">01.00</option>
+                <option value="2">02.00</option>
+                <option value="3">03.00</option>
+                <option value="4">04.00</option>
+                <option value="5">05.00</option>
+                <option value="6">06.00</option>
+                <option value="7">07.00</option>
+                <option value="8">08.00</option>
+                <option value="9">09.00</option>
+                <option value="10">10.00</option>
+                <option value="11">11.00</option>
+                <option value="12">12.00</option>
+                <option value="13">13.00</option>
+                <option value="14">14.00</option>
+                <option value="15">15.00</option>
+                <option value="16">16.00</option>
+                <option value="17">17.00</option>
+                <option value="18">18.00</option>
+                <option value="19">19.00</option>
+                <option value="20">20.00</option>
+                <option value="21">21.00</option>
+                <option value="22">22.00</option>
+                <option value="23">23.00</option>
+              </select>
+              <p class="form__hata" id="baslangic-hata" hidden></p>
+            </div>
+            <div class="form__alan">
+              <label for="saat">Kaç saat?</label>
+              <select id="saat" name="saat" required aria-describedby="yildiz-bilgi saat-hata">
+                <option value="">Seç</option>
+                <option value="1">1 saat</option>
+                <option value="2">2 saat</option>
+                <option value="3">3 saat</option>
+                <option value="4">4 saat</option>
+                <option value="5">5 saat</option>
+                <option value="6">6 saat</option>
+                <option value="7">7 saat</option>
+                <option value="8">8 saat</option>
+              </select>
+              <p class="form__hata" id="saat-hata" hidden></p>
+            </div>
+            <p class="yildiz-bilgi" id="yildiz-bilgi" role="status">FOCUS masasında, PODS kabininde ya da MEET odasında çalıştığın her saat 1 yıldız kazandırır. 5 yıldız bir içecek eder.</p>
+          </div>
+
+          <div class="form__alan">
+            <label for="ad">Adın</label>
+            <input id="ad" name="ad" type="text" autocomplete="name" maxlength="80" required aria-describedby="ad-hata">
+            <p class="form__hata" id="ad-hata" hidden></p>
+          </div>
+
+          <div class="form__alan">
+            <label for="tip">Hangisi sana uyuyor?</label>
+            <select id="tip" name="tip" required aria-describedby="tip-hata">
+              <option value="">Seç</option>
+              <option value="öğrenci">Öğrenciyim</option>
+              <option value="freelancer">Serbest çalışıyorum</option>
+              <option value="topluluk">Bir topluluk adına geliyorum</option>
+              <option value="ekip">Ekibimle geliyorum</option>
+            </select>
+            <p class="form__hata" id="tip-hata" hidden></p>
+          </div>
+
+          <div class="form__alan">
+            <label for="email">E-posta</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="email-ipucu email-hata">
+            <p class="form__ipucu" id="email-ipucu">Yıldızların bu adreste birikir. Örnek: ad@ornek.com</p>
+            <p class="form__hata" id="email-hata" hidden></p>
+          </div>
+
+          <div class="form__alan">
+            <label for="telefon">Telefon</label>
+            <input id="telefon" name="telefon" type="tel" autocomplete="tel" maxlength="25" required aria-describedby="telefon-ipucu telefon-hata">
+            <p class="form__ipucu" id="telefon-ipucu">Örnek: 05xx xxx xx xx</p>
+            <p class="form__hata" id="telefon-hata" hidden></p>
+          </div>
+
+          <div class="form__alan form__alan--genis">
+            <div class="form__onay">
+              <input id="kvkk" name="kvkk" type="checkbox" required aria-describedby="kvkk-hata">
+              <label for="kvkk"><a href="kvkk.html">KVKK aydınlatma metnini</a> okudum.</label>
+            </div>
+            <p class="form__hata" id="kvkk-hata" hidden></p>
+          </div>
+
+          <div class="form__bos" aria-hidden="true">
+            <label for="website">Bu alanı boş bırak</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <p class="rez-tutar form__alan--genis" id="rez-tutar" role="status" hidden></p>
+
+          <div class="form__eylem form__alan--genis">
+            <button type="submit" class="dugme dugme--ana" disabled>Rezervasyonu tamamla</button>
+          </div>
+        </form>
+
+        <section class="rez-onay" id="rez-onay" aria-labelledby="rez-onay-baslik" hidden>
+          <h2 id="rez-onay-baslik" tabindex="-1">Yerini ayırdık.</h2>
+          <p class="rez-onay__kod-satir">Rezervasyon kodun <strong class="rez-onay__kod" id="rez-kod"></strong></p>
+          <dl class="rez-onay__detay" id="rez-detay"></dl>
+          <p class="yildiz-bilgi" id="rez-yildiz" hidden></p>
+          <p>Geldiğinde bu kodu barda söylemen yeterli. Kaydına sonra <a id="rez-rezervasyonum" href="rezervasyonum.html">Rezervasyonum</a> sayfasından bakabilir, gelemeyeceksen iptal edebilirsin.</p>
+          <div class="rez-onay__eylem">
+            <button type="button" class="dugme dugme--ana" id="rez-takvim">Takvime ekle</button>
+            <button type="button" class="dugme dugme--ikincil" id="rez-paylas">Ekibine gönder</button>
+            <button type="button" class="dugme dugme--ikincil" id="rez-yeni">Yeni rezervasyon</button>
+          </div>
+          <p class="rez-onay__bildirim" id="rez-bildirim" role="status"></p>
+        </section>
+      </div>
+    </section>
+
+    <dialog class="alan-dialog rez-bilgi" id="rez-bilgi" aria-labelledby="rez-bilgi-baslik">
+      <div class="alan-dialog__ic">
+        <button type="button" class="alan-dialog__kapat" data-kapat>Kapat</button>
+        <div class="alan-dialog__sahne">
+          <img class="alan-dialog__gorsel" src="assets/images/yer-tutucu/konsept-4x3.svg" width="1200" height="900" alt="">
+          <div class="alan-3d" data-3d hidden></div>
+        </div>
+        <div class="alan-3d__arac" data-3d-arac role="toolbar" aria-label="3D önizleme denetimleri" hidden>
+          <div class="alan-3d__grup" role="group" aria-label="Görünüm">
+            <button type="button" class="alan-3d__dugme" data-gorunum="3d" aria-pressed="true">3D model</button>
+            <button type="button" class="alan-3d__dugme" data-gorunum="foto" aria-pressed="false">Fotoğraf</button>
+          </div>
+          <div class="alan-3d__grup">
+            <button type="button" class="alan-3d__dugme" data-dondur aria-pressed="true">Döndür</button>
+            <button type="button" class="alan-3d__dugme" data-durdur aria-pressed="false">Durdur</button>
+          </div>
+          <div class="alan-3d__grup" role="group" aria-label="Oda boyutu" data-oda-boyu hidden>
+            <button type="button" class="alan-3d__dugme" data-model="g04" aria-pressed="false">2 kişilik</button>
+            <button type="button" class="alan-3d__dugme" data-model="g05" aria-pressed="true">4 kişilik</button>
+            <button type="button" class="alan-3d__dugme" data-model="g06" aria-pressed="false">8 kişilik</button>
+          </div>
+          <p class="alan-3d__ipucu">Sürükleyerek çevir, iki parmakla ya da tekerlekle yakınlaştır.</p>
+        </div>
+        <h2 id="rez-bilgi-baslik" data-alan="ad"></h2>
+        <p data-alan="aciklama"></p>
+        <div class="rez-bilgi__ornek">
+          <p class="rez-bilgi__ornek-baslik">Örnek görseller</p>
+          <ul class="rez-bilgi__kucukler" data-kucukler></ul>
+        </div>
+        <button type="button" class="dugme dugme--ana" data-sec>Bu alanı seç</button>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- ortak:footer:bas -->
+  <footer class="site-alt koyu">
+    <div class="kap">
+      <div class="site-alt__izgara">
+        <div class="site-alt__grup site-alt__marka">
+          <a class="site-alt__logo" href="index.html">
+            <img src="assets/images/base-logo.webp" width="926" height="219" alt="BASE ana sayfa" loading="lazy">
+          </a>
+          <p>BASE, Bandırma'da 7/24 açık bir çalışma kafesi. Sessiz çalışma, görüşme kabinleri, ekip odaları ve kahve molası aynı çatı altında.</p>
+        </div>
+        <nav class="site-alt__grup" aria-labelledby="alt-sayfalar">
+          <h2 class="site-alt__baslik" id="alt-sayfalar">Sayfalar</h2>
+          <ul role="list">
+            <li><a class="site-alt__link" href="index.html">Ana Sayfa</a></li>
+            <li><a class="site-alt__link" href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a class="site-alt__link" href="alanlar.html">Alanlar</a></li>
+            <li><a class="site-alt__link" href="menu.html">Kafe Menüsü</a></li>
+            <li><a class="site-alt__link" href="topluluk.html">Topluluk ve Ekipler</a></li>
+            <li><a class="site-alt__link" href="galeri.html">Galeri</a></li>
+            <li><a class="site-alt__link" href="rezervasyon.html">Rezervasyon</a></li>
+            <li><a class="site-alt__link" href="iletisim.html">İletişim</a></li>
+          </ul>
+        </nav>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">İletişim</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Adres</dt><dd>Paşabayır Mah. Karamel Sok. No: 24, 10200 Bandırma/Balıkesir</dd></div>
+            <div><dt>E-posta</dt><dd><a href="mailto:basecoworkingcafe@gmail.com">basecoworkingcafe@gmail.com</a></dd></div>
+            <div><dt>Telefon</dt><dd><a href="tel:+902660001024">0266 000 10 24</a></dd></div>
+          </dl>
+          <p class="site-alt__not">7/24 açık.</p>
+        </div>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">Sosyal medya</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/basecoworkingcafe/" target="_blank" rel="noopener">@basecoworkingcafe</a></dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="site-alt__telif">© BASE · Bandırma <a class="site-alt__rezum" href="asistan.html">BASE Asistan</a> <a class="site-alt__rezum" href="rezervasyonum.html">Rezervasyonum</a> <a class="site-alt__yasal" href="kvkk.html">KVKK aydınlatma metni</a></p>
+    </div>
+  </footer>
+  <!-- ortak:footer:son -->
+</body>
+</html>

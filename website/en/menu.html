@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Menu | BASE</title>
+  <meta name="description" content="The BASE coffee bar menu with photos: classic coffees, cold drinks, snacks, savory bites and sweets.">
+  <link rel="alternate" hreflang="tr" href="../menu.html">
+  <link rel="alternate" hreflang="en" href="menu.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/menu.js" defer></script>
+  <script src="../js/damla.js" defer></script>
+  <script src="../js/rez-araclar.js" defer></script>
+  <script src="../js/asistan.js" defer></script>
+  <meta property="og:title" content="Café Menu | BASE">
+  <meta property="og:description" content="The BASE coffee bar menu with photos: classic coffees, cold drinks, snacks, savory bites and sweets.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://base-coworking-five.vercel.app/en/menu.html">
+  <meta property="og:image" content="https://base-coworking-five.vercel.app/assets/images/paylasim.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+</head>
+<body>
+  <a class="atla-baglanti" href="#icerik">Skip to content</a>
+
+  <!-- Bu sayfayı tools/menu.py üretir; elle düzenleme. -->
+    <!-- ortak:header:bas -->
+  <header class="site-ust">
+    <div class="kap site-ust__ic">
+      <a class="site-ust__logo" href="index.html">
+        <img src="../assets/images/base-logo.webp" width="926" height="219" alt="BASE home page">
+      </a>
+      <button class="menu-dugme" id="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu" hidden>
+        <span class="menu-dugme__simge" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+      <div class="site-ust__panel" id="ana-menu">
+        <nav class="site-menu" aria-label="Main menu">
+          <ul class="site-menu__liste" role="list">
+            <li><a class="site-menu__link" href="index.html">Home</a></li>
+            <li><a class="site-menu__link" href="about.html">About</a></li>
+            <li><a class="site-menu__link" href="spaces.html">Spaces</a></li>
+            <li><a class="site-menu__link" href="menu.html" aria-current="page">Café Menu</a></li>
+            <li><a class="site-menu__link" href="community.html">Community &amp; Teams</a></li>
+            <li><a class="site-menu__link" href="gallery.html">Gallery</a></li>
+            <li><a class="site-menu__link" href="reservation.html">Reservations</a></li>
+            <li><a class="site-menu__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="site-ust__eylem">
+          <a class="site-ust__dil" href="../menu.html" hreflang="tr" lang="tr">Türkçe</a>
+          <a class="site-ust__cta" href="reservation.html">Book a Table</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ortak:header:son -->
+
+  <main id="icerik">
+    <div class="sayfa-bas">
+      <div class="kap">
+        <h1>Café Menu</h1>
+        <p class="sayfa-bas__giris">Grab a coffee, pick something to go with it, head back to your desk. No booking needed; order at the bar.</p>
+      </div>
+    </div>
+
+    <nav class="menu-serit" aria-label="Menu sections">
+      <div class="kap">
+          <ul class="menu-cipler" role="list">
+            <li><a class="menu-cip" href="#tumu">All</a></li>
+            <li><a class="menu-cip" href="#kahveler">Classic coffees</a></li>
+            <li><a class="menu-cip" href="#soguk">Cold drinks</a></li>
+            <li><a class="menu-cip" href="#atistirmaliklar">Snacks</a></li>
+            <li><a class="menu-cip" href="#tuzlular">Savory</a></li>
+            <li><a class="menu-cip" href="#tatlilar">Sweets</a></li>
+            <li><a class="menu-cip" href="#sutler">Milk options</a></li>
+            <li><a class="menu-cip" href="#ekstralar">Extras</a></li>
+          </ul>
+      </div>
+    </nav>
+
+    <div class="bolum menu-sayfa" id="tumu">
+      <div class="kap">
+        <section class="menu-bolum" id="kahveler" aria-labelledby="kahveler-baslik">
+          <h2 id="kahveler-baslik">Classic coffees</h2>
+          <ul class="urunler" role="list">
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/filtre-kahve.webp" width="800" height="600" alt="Filter coffee" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Filter coffee</h3><p class="urun__fiyat">85 TL</p></div>
+              <p class="urun__not">Freshly ground, clean and easy to sip.</p>
+              <p class="urun__kcal">5 kcal</p>
+              <p class="urun__alerjen">Allergens: none declared</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/espresso.webp" width="800" height="600" alt="Espresso" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Espresso</h3><p class="urun__fiyat">80 TL</p></div>
+              <p class="urun__not">A single shot, full body, fine crema.</p>
+              <p class="urun__kcal">5 kcal</p>
+              <p class="urun__alerjen">Allergens: none declared</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/americano.webp" width="800" height="600" alt="Americano" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Americano</h3><p class="urun__fiyat">100 TL</p></div>
+              <p class="urun__not">Espresso and hot water.</p>
+              <p class="urun__kcal">10 kcal</p>
+              <p class="urun__alerjen">Allergens: none declared</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/latte.webp" width="800" height="600" alt="Latte" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Latte</h3><p class="urun__fiyat">125 TL</p></div>
+              <p class="urun__not">Espresso, plenty of steamed milk, thin foam.</p>
+              <p class="urun__kcal">190 kcal</p>
+              <p class="urun__alerjen">Allergens: Milk</p>
+              <p class="urun__sut"><a href="#sutler">Choose your milk</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/cappuccino.webp" width="800" height="600" alt="Cappuccino" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Cappuccino</h3><p class="urun__fiyat">120 TL</p></div>
+              <p class="urun__not">Espresso, steamed milk and thick foam.</p>
+              <p class="urun__kcal">130 kcal</p>
+              <p class="urun__alerjen">Allergens: Milk</p>
+              <p class="urun__sut"><a href="#sutler">Choose your milk</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/flat-white.webp" width="800" height="600" alt="Flat white" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Flat white</h3><p class="urun__fiyat">125 TL</p></div>
+              <p class="urun__not">Double espresso with velvety milk.</p>
+              <p class="urun__kcal">140 kcal</p>
+              <p class="urun__alerjen">Allergens: Milk</p>
+              <p class="urun__sut"><a href="#sutler">Choose your milk</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/mocha.webp" width="800" height="600" alt="Mocha" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Mocha</h3><p class="urun__fiyat">145 TL</p></div>
+              <p class="urun__not">Espresso, dark chocolate, steamed milk and whipped cream.</p>
+              <p class="urun__kcal">340 kcal</p>
+              <p class="urun__alerjen">Allergens: Milk, Soy</p>
+              <p class="urun__sut"><a href="#sutler">Choose your milk</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/white-mocha.webp" width="800" height="600" alt="White mocha" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>White mocha</h3><p class="urun__fiyat">150 TL</p></div>
+              <p class="urun__not">Espresso, white chocolate, steamed milk and whipped cream.</p>
+              <p class="urun__kcal">390 kcal</p>
+              <p class="urun__alerjen">Allergens: Milk, Soy</p>
+              <p class="urun__sut"><a href="#sutler">Choose your milk</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/sicak-cikolata.webp" width="800" height="600" alt="Hot chocolate" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Hot chocolate</h3><p class="urun__fiyat">130 TL</p></div>
+              <p class="urun__not">Dark chocolate and steamed milk; no coffee.</p>
+              <p class="urun__kcal">320 kcal</p>
+              <p class="urun__alerjen">Allergens: Milk, Soy</p>
+              <p class="urun__sut"><a href="#sutler">Choose your milk</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/turk-kahvesi.webp" width="800" height="600" alt="Turkish coffee" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Turkish coffee</h3><p class="urun__fiyat">80 TL</p></div>
+              <p class="urun__not">Slowly brewed in a cezve, rich foam.</p>
+              <p class="urun__kcal">10 kcal</p>
+              <p class="urun__alerjen">Allergens: none declared</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/cay.webp" width="800" height="600" alt="Tea" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Tea</h3><p class="urun__fiyat">40 TL</p></div>
+              <p class="urun__not">Brewed Turkish tea in a tulip glass.</p>
+              <p class="urun__kcal">2 kcal</p>
+              <p class="urun__alerjen">Allergens: none declared</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-bolum" id="soguk" aria-labelledby="soguk-baslik">
+          <h2 id="soguk-baslik">Cold drinks</h2>
+          <ul class="urunler" role="list">
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/iced-latte.webp" width="800" height="600" alt="Iced latte" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Iced latte</h3><p class="urun__fiyat">140 TL</p></div>
+              <p class="urun__not">Cold milk, ice and espresso on top.</p>
+              <p class="urun__kcal">130 kcal</p>
+              <p class="urun__alerjen">Allergens: Milk</p>
+              <p class="urun__sut"><a href="#sutler">Choose your milk</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/iced-americano.webp" width="800" height="600" alt="Iced americano" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Iced americano</h3><p class="urun__fiyat">110 TL</p></div>
+              <p class="urun__not">Espresso, cold water and ice.</p>
+              <p class="urun__kcal">10 kcal</p>
+              <p class="urun__alerjen">Allergens: none declared</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/cold-brew.webp" width="800" height="600" alt="Cold brew" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Cold brew</h3><p class="urun__fiyat">130 TL</p></div>
+              <p class="urun__not">Steeped slowly in cold water, smooth taste.</p>
+              <p class="urun__kcal">10 kcal</p>
+              <p class="urun__alerjen">Allergens: none declared</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/limonata.webp" width="800" height="600" alt="Homemade lemonade" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Homemade lemonade</h3><p class="urun__fiyat">105 TL</p></div>
+              <p class="urun__not">Fresh lemon, mint and ice.</p>
+              <p class="urun__kcal">130 kcal</p>
+              <p class="urun__alerjen">Allergens: none declared</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-bolum" id="atistirmaliklar" aria-labelledby="atistirmaliklar-baslik">
+          <h2 id="atistirmaliklar-baslik">Snacks</h2>
+          <ul class="urunler" role="list">
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/kuruyemis.webp" width="800" height="600" alt="Mixed nuts" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Mixed nuts</h3><p class="urun__fiyat">75 TL</p></div>
+              <p class="urun__not">Almonds, hazelnuts, cashews and raisins.</p>
+              <p class="urun__kcal">270 kcal</p>
+              <p class="urun__alerjen">Allergens: Tree nuts, Sulfites</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/granola-bar.webp" width="800" height="600" alt="Granola bar" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Granola bar</h3><p class="urun__fiyat">65 TL</p></div>
+              <p class="urun__not">Oats, honey and nuts.</p>
+              <p class="urun__kcal">210 kcal</p>
+              <p class="urun__alerjen">Allergens: Gluten, Tree nuts</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/meyve-kasesi.webp" width="800" height="600" alt="Fruit bowl" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Fruit bowl</h3><p class="urun__fiyat">110 TL</p></div>
+              <p class="urun__not">Seasonal fruit, cut daily.</p>
+              <p class="urun__kcal">120 kcal</p>
+              <p class="urun__alerjen">Allergens: none declared</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/yogurt-granola.webp" width="800" height="600" alt="Yogurt and granola" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Yogurt and granola</h3><p class="urun__fiyat">125 TL</p></div>
+              <p class="urun__not">Strained yogurt, granola, honey and fruit.</p>
+              <p class="urun__kcal">330 kcal</p>
+              <p class="urun__alerjen">Allergens: Milk, Gluten, Tree nuts</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-bolum" id="tuzlular" aria-labelledby="tuzlular-baslik">
+          <h2 id="tuzlular-baslik">Savory</h2>
+          <ul class="urunler" role="list">
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/sandvic.webp" width="800" height="600" alt="Sandwich" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Sandwich</h3><p class="urun__fiyat">185 TL</p></div>
+              <p class="urun__not">Sourdough, cheese, tomato and arugula.</p>
+              <p class="urun__kcal">420 kcal</p>
+              <p class="urun__alerjen">Allergens: Gluten, Milk</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/kasarli-tost.webp" width="800" height="600" alt="Cheese toastie" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Cheese toastie</h3><p class="urun__fiyat">150 TL</p></div>
+              <p class="urun__not">Crisp bread with plenty of melted kashar.</p>
+              <p class="urun__kcal">460 kcal</p>
+              <p class="urun__alerjen">Allergens: Gluten, Milk</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/pogaca.webp" width="800" height="600" alt="Cheese pogaca" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Cheese pogaca</h3><p class="urun__fiyat">60 TL</p></div>
+              <p class="urun__not">Soft pastry with white cheese and parsley.</p>
+              <p class="urun__kcal">310 kcal</p>
+              <p class="urun__alerjen">Allergens: Gluten, Milk, Egg</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/kis.webp" width="800" height="600" alt="Vegetable quiche" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Vegetable quiche</h3><p class="urun__fiyat">140 TL</p></div>
+              <p class="urun__not">A slice with spinach, mushroom and cheese.</p>
+              <p class="urun__kcal">380 kcal</p>
+              <p class="urun__alerjen">Allergens: Gluten, Milk, Egg</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-bolum" id="tatlilar" aria-labelledby="tatlilar-baslik">
+          <h2 id="tatlilar-baslik">Sweets</h2>
+          <ul class="urunler" role="list">
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/kurabiye.webp" width="800" height="600" alt="Cookie" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Cookie</h3><p class="urun__fiyat">70 TL</p></div>
+              <p class="urun__not">Chocolate chip, crisp edges, soft center.</p>
+              <p class="urun__kcal">290 kcal</p>
+              <p class="urun__alerjen">Allergens: Gluten, Milk, Egg, Soy</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/kruvasan.webp" width="800" height="600" alt="Croissant" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Croissant</h3><p class="urun__fiyat">100 TL</p></div>
+              <p class="urun__not">Flaky and buttery.</p>
+              <p class="urun__kcal">300 kcal</p>
+              <p class="urun__alerjen">Allergens: Gluten, Milk, Egg</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/brownie.webp" width="800" height="600" alt="Brownie" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Brownie</h3><p class="urun__fiyat">110 TL</p></div>
+              <p class="urun__not">Rich chocolate, moist inside.</p>
+              <p class="urun__kcal">400 kcal</p>
+              <p class="urun__alerjen">Allergens: Gluten, Milk, Egg, Soy</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="../assets/images/menu/cheesecake.webp" width="800" height="600" alt="Basque cheesecake" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Basque cheesecake</h3><p class="urun__fiyat">170 TL</p></div>
+              <p class="urun__not">Caramelized top, creamy center.</p>
+              <p class="urun__kcal">450 kcal</p>
+              <p class="urun__alerjen">Allergens: Milk, Egg, Gluten</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-bolum" id="sutler" aria-labelledby="sutler-baslik">
+          <h2 id="sutler-baslik">Milk options</h2>
+          <p>You choose the milk for any milk-based drink. Just tell the barista when you order. The whipped cream and chocolate in the mocha and white mocha contain milk whichever milk you choose.</p>
+          <ul class="sutler" role="list">
+            <li>
+              <h3>Whole milk</h3>
+              <p class="urun__not">Our standard, with the fullest foam.</p>
+              <p class="urun__alerjen">Allergens: Milk</p>
+            </li>
+            <li>
+              <h3>Skimmed milk</h3>
+              <p class="urun__not">A lighter cup.</p>
+              <p class="urun__alerjen">Allergens: Milk</p>
+            </li>
+            <li>
+              <h3>Lactose-free milk</h3>
+              <p class="urun__not">Cow&#x27;s milk with the lactose broken down. Not suitable for milk allergy.</p>
+              <p class="urun__alerjen">Allergens: Milk</p>
+            </li>
+            <li>
+              <h3>Protein milk</h3>
+              <p class="urun__not">Cow&#x27;s milk with added protein.</p>
+              <p class="urun__alerjen">Allergens: Milk</p>
+            </li>
+            <li>
+              <h3>Oat milk</h3>
+              <p class="urun__not">Plant-based, slightly sweet.</p>
+              <p class="urun__alerjen">Allergens: Gluten</p>
+            </li>
+            <li>
+              <h3>Almond milk</h3>
+              <p class="urun__not">Plant-based, lightly nutty.</p>
+              <p class="urun__alerjen">Allergens: Tree nuts</p>
+            </li>
+            <li>
+              <h3>Coconut milk</h3>
+              <p class="urun__not">Plant-based, with a clear coconut flavor.</p>
+              <p class="urun__alerjen">Allergens: none declared</p>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-bolum" id="ekstralar" aria-labelledby="ekstralar-baslik">
+          <h2 id="ekstralar-baslik">Extras</h2>
+          <p>Add them to your drink or dessert. Prices are per portion, on top of the item price.</p>
+          <ul class="sutler" role="list">
+            <li>
+              <div class="urun__bas"><h3>Whipped cream</h3><p class="urun__fiyat">+25 TL</p></div>
+              <p class="urun__not">A swirl on top of your drink.</p>
+              <p class="urun__kcal">80 kcal</p>
+              <p class="urun__alerjen">Allergens: Milk</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Extra espresso shot</h3><p class="urun__fiyat">+35 TL</p></div>
+              <p class="urun__not">One more shot for a stronger cup.</p>
+              <p class="urun__kcal">5 kcal</p>
+              <p class="urun__alerjen">Allergens: none declared</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Vanilla syrup</h3><p class="urun__fiyat">+20 TL</p></div>
+              <p class="urun__not">Soft and sweet.</p>
+              <p class="urun__kcal">50 kcal</p>
+              <p class="urun__alerjen">Allergens: none declared</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Hazelnut syrup</h3><p class="urun__fiyat">+20 TL</p></div>
+              <p class="urun__not">Roasted hazelnut flavor.</p>
+              <p class="urun__kcal">50 kcal</p>
+              <p class="urun__alerjen">Allergens: Tree nuts</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Caramel sauce</h3><p class="urun__fiyat">+20 TL</p></div>
+              <p class="urun__not">Milk caramel, stirred in or on top.</p>
+              <p class="urun__kcal">55 kcal</p>
+              <p class="urun__alerjen">Allergens: Milk</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Chocolate sauce</h3><p class="urun__fiyat">+20 TL</p></div>
+              <p class="urun__not">Dark chocolate sauce.</p>
+              <p class="urun__kcal">60 kcal</p>
+              <p class="urun__alerjen">Allergens: Milk, Soy</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Scoop of vanilla ice cream</h3><p class="urun__fiyat">+40 TL</p></div>
+              <p class="urun__not">For your coffee or your brownie.</p>
+              <p class="urun__kcal">110 kcal</p>
+              <p class="urun__alerjen">Allergens: Milk, Egg</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Honey</h3><p class="urun__fiyat">+15 TL</p></div>
+              <p class="urun__not">For tea, yogurt or fruit.</p>
+              <p class="urun__kcal">45 kcal</p>
+              <p class="urun__alerjen">Allergens: none declared</p>
+            </li>
+          </ul>
+        </section>
+        <div class="menu-uyari">
+          <h2>If you have an allergy</h2>
+          <p>Allergen information follows each recipe. Everything is prepared at the same bar, so any item may contain traces of milk, gluten, egg, nuts, soy and sesame. If you have an allergy, tell the barista before you order.</p>
+        </div>
+        <p class="menu-not">Calorie values are approximate and based on our standard recipes and portions. Milk-based drinks are counted with whole milk, without extras.</p>
+        <p class="menu-not">With 5 stars, a filter coffee, latte, iced latte or tea is on us.</p>
+      </div>
+    </div>
+  </main>
+
+    <!-- ortak:footer:bas -->
+  <footer class="site-alt koyu">
+    <div class="kap">
+      <div class="site-alt__izgara">
+        <div class="site-alt__grup site-alt__marka">
+          <a class="site-alt__logo" href="index.html">
+            <img src="../assets/images/base-logo.webp" width="926" height="219" alt="BASE home page" loading="lazy">
+          </a>
+          <p>BASE is a 24/7 work café in Bandırma, Türkiye. Quiet focus, call booths, team rooms and coffee breaks under one roof.</p>
+        </div>
+        <nav class="site-alt__grup" aria-labelledby="alt-sayfalar">
+          <h2 class="site-alt__baslik" id="alt-sayfalar">Pages</h2>
+          <ul role="list">
+            <li><a class="site-alt__link" href="index.html">Home</a></li>
+            <li><a class="site-alt__link" href="about.html">About</a></li>
+            <li><a class="site-alt__link" href="spaces.html">Spaces</a></li>
+            <li><a class="site-alt__link" href="menu.html">Café Menu</a></li>
+            <li><a class="site-alt__link" href="community.html">Community &amp; Teams</a></li>
+            <li><a class="site-alt__link" href="gallery.html">Gallery</a></li>
+            <li><a class="site-alt__link" href="reservation.html">Reservations</a></li>
+            <li><a class="site-alt__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">Contact</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Address</dt><dd>Paşabayır Mah. Karamel Sok. No: 24, 10200 Bandırma/Balıkesir</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:basecoworkingcafe@gmail.com">basecoworkingcafe@gmail.com</a></dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+902660001024">0266 000 10 24</a></dd></div>
+          </dl>
+          <p class="site-alt__not">Open 24/7.</p>
+        </div>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">Social media</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/basecoworkingcafe/" target="_blank" rel="noopener">@basecoworkingcafe</a></dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="site-alt__telif">© BASE · Bandırma <a class="site-alt__rezum" href="assistant.html">BASE Assistant</a> <a class="site-alt__rezum" href="my-booking.html">My booking</a> <a class="site-alt__yasal" href="privacy.html">Privacy notice</a></p>
+    </div>
+  </footer>
+  <!-- ortak:footer:son -->
+</body>
+</html>

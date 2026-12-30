@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kafe Menüsü | BASE</title>
+  <meta name="description" content="BASE kahve barının fotoğraflı menüsü: klasik kahveler, soğuk içecekler, atıştırmalıklar, tuzlular ve tatlılar.">
+  <link rel="alternate" hreflang="tr" href="menu.html">
+  <link rel="alternate" hreflang="en" href="en/menu.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/menu.js" defer></script>
+  <script src="js/damla.js" defer></script>
+  <script src="js/rez-araclar.js" defer></script>
+  <script src="js/asistan.js" defer></script>
+  <meta property="og:title" content="Kafe Menüsü | BASE">
+  <meta property="og:description" content="BASE kahve barının fotoğraflı menüsü: klasik kahveler, soğuk içecekler, atıştırmalıklar, tuzlular ve tatlılar.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://base-coworking-five.vercel.app/menu.html">
+  <meta property="og:image" content="https://base-coworking-five.vercel.app/assets/images/paylasim.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+</head>
+<body>
+  <a class="atla-baglanti" href="#icerik">İçeriğe geç</a>
+
+  <!-- Bu sayfayı tools/menu.py üretir; elle düzenleme. -->
+    <!-- ortak:header:bas -->
+  <header class="site-ust">
+    <div class="kap site-ust__ic">
+      <a class="site-ust__logo" href="index.html">
+        <img src="assets/images/base-logo.webp" width="926" height="219" alt="BASE ana sayfa">
+      </a>
+      <button class="menu-dugme" id="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu" hidden>
+        <span class="menu-dugme__simge" aria-hidden="true"></span>
+        <span>Menü</span>
+      </button>
+      <div class="site-ust__panel" id="ana-menu">
+        <nav class="site-menu" aria-label="Ana menü">
+          <ul class="site-menu__liste" role="list">
+            <li><a class="site-menu__link" href="index.html">Ana Sayfa</a></li>
+            <li><a class="site-menu__link" href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a class="site-menu__link" href="alanlar.html">Alanlar</a></li>
+            <li><a class="site-menu__link" href="menu.html" aria-current="page">Kafe Menüsü</a></li>
+            <li><a class="site-menu__link" href="topluluk.html">Topluluk ve Ekipler</a></li>
+            <li><a class="site-menu__link" href="galeri.html">Galeri</a></li>
+            <li><a class="site-menu__link" href="rezervasyon.html">Rezervasyon</a></li>
+            <li><a class="site-menu__link" href="iletisim.html">İletişim</a></li>
+          </ul>
+        </nav>
+        <div class="site-ust__eylem">
+          <a class="site-ust__dil" href="en/menu.html" hreflang="en" lang="en">English</a>
+          <a class="site-ust__cta" href="rezervasyon.html">Rezervasyon Yap</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ortak:header:son -->
+
+  <main id="icerik">
+    <div class="sayfa-bas">
+      <div class="kap">
+        <h1>Kafe Menüsü</h1>
+        <p class="sayfa-bas__giris">Kahveni al, yanına bir şey seç, masana dön. Rezervasyon gerekmez; siparişini barda ver.</p>
+      </div>
+    </div>
+
+    <nav class="menu-serit" aria-label="Menü bölümleri">
+      <div class="kap">
+          <ul class="menu-cipler" role="list">
+            <li><a class="menu-cip" href="#tumu">Tümü</a></li>
+            <li><a class="menu-cip" href="#kahveler">Klasik kahveler</a></li>
+            <li><a class="menu-cip" href="#soguk">Soğuk içecekler</a></li>
+            <li><a class="menu-cip" href="#atistirmaliklar">Atıştırmalıklar</a></li>
+            <li><a class="menu-cip" href="#tuzlular">Tuzlular</a></li>
+            <li><a class="menu-cip" href="#tatlilar">Tatlılar</a></li>
+            <li><a class="menu-cip" href="#sutler">Süt seçenekleri</a></li>
+            <li><a class="menu-cip" href="#ekstralar">Ekstralar</a></li>
+          </ul>
+      </div>
+    </nav>
+
+    <div class="bolum menu-sayfa" id="tumu">
+      <div class="kap">
+        <section class="menu-bolum" id="kahveler" aria-labelledby="kahveler-baslik">
+          <h2 id="kahveler-baslik">Klasik kahveler</h2>
+          <ul class="urunler" role="list">
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/filtre-kahve.webp" width="800" height="600" alt="Filtre kahve" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Filtre kahve</h3><p class="urun__fiyat">85 TL</p></div>
+              <p class="urun__not">Taze öğütülmüş çekirdekten, sade ve uzun içim.</p>
+              <p class="urun__kcal">5 kcal</p>
+              <p class="urun__alerjen">Alerjen: bildirilen alerjen yok</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/espresso.webp" width="800" height="600" alt="Espresso" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Espresso</h3><p class="urun__fiyat">80 TL</p></div>
+              <p class="urun__not">Tek shot, yoğun gövde, ince krema.</p>
+              <p class="urun__kcal">5 kcal</p>
+              <p class="urun__alerjen">Alerjen: bildirilen alerjen yok</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/americano.webp" width="800" height="600" alt="Americano" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Americano</h3><p class="urun__fiyat">100 TL</p></div>
+              <p class="urun__not">Espresso ve sıcak su.</p>
+              <p class="urun__kcal">10 kcal</p>
+              <p class="urun__alerjen">Alerjen: bildirilen alerjen yok</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/latte.webp" width="800" height="600" alt="Latte" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Latte</h3><p class="urun__fiyat">125 TL</p></div>
+              <p class="urun__not">Espresso, bol sıcak süt, ince köpük.</p>
+              <p class="urun__kcal">190 kcal</p>
+              <p class="urun__alerjen">Alerjen: Süt</p>
+              <p class="urun__sut"><a href="#sutler">Sütünü seç</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/cappuccino.webp" width="800" height="600" alt="Cappuccino" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Cappuccino</h3><p class="urun__fiyat">120 TL</p></div>
+              <p class="urun__not">Espresso, sıcak süt ve kalın köpük.</p>
+              <p class="urun__kcal">130 kcal</p>
+              <p class="urun__alerjen">Alerjen: Süt</p>
+              <p class="urun__sut"><a href="#sutler">Sütünü seç</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/flat-white.webp" width="800" height="600" alt="Flat white" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Flat white</h3><p class="urun__fiyat">125 TL</p></div>
+              <p class="urun__not">Çift shot espresso, kadifemsi süt.</p>
+              <p class="urun__kcal">140 kcal</p>
+              <p class="urun__alerjen">Alerjen: Süt</p>
+              <p class="urun__sut"><a href="#sutler">Sütünü seç</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/mocha.webp" width="800" height="600" alt="Mocha" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Mocha</h3><p class="urun__fiyat">145 TL</p></div>
+              <p class="urun__not">Espresso, bitter çikolata, sıcak süt ve krema.</p>
+              <p class="urun__kcal">340 kcal</p>
+              <p class="urun__alerjen">Alerjen: Süt, Soya</p>
+              <p class="urun__sut"><a href="#sutler">Sütünü seç</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/white-mocha.webp" width="800" height="600" alt="White mocha" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>White mocha</h3><p class="urun__fiyat">150 TL</p></div>
+              <p class="urun__not">Espresso, beyaz çikolata, sıcak süt ve krema.</p>
+              <p class="urun__kcal">390 kcal</p>
+              <p class="urun__alerjen">Alerjen: Süt, Soya</p>
+              <p class="urun__sut"><a href="#sutler">Sütünü seç</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/sicak-cikolata.webp" width="800" height="600" alt="Sıcak çikolata" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Sıcak çikolata</h3><p class="urun__fiyat">130 TL</p></div>
+              <p class="urun__not">Bitter çikolata ve sıcak süt; kahve yok.</p>
+              <p class="urun__kcal">320 kcal</p>
+              <p class="urun__alerjen">Alerjen: Süt, Soya</p>
+              <p class="urun__sut"><a href="#sutler">Sütünü seç</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/turk-kahvesi.webp" width="800" height="600" alt="Türk kahvesi" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Türk kahvesi</h3><p class="urun__fiyat">80 TL</p></div>
+              <p class="urun__not">Cezvede ağır ağır pişer, bol köpüklü.</p>
+              <p class="urun__kcal">10 kcal</p>
+              <p class="urun__alerjen">Alerjen: bildirilen alerjen yok</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/cay.webp" width="800" height="600" alt="Çay" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Çay</h3><p class="urun__fiyat">40 TL</p></div>
+              <p class="urun__not">Demlik çayı, ince belli bardakta.</p>
+              <p class="urun__kcal">2 kcal</p>
+              <p class="urun__alerjen">Alerjen: bildirilen alerjen yok</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-bolum" id="soguk" aria-labelledby="soguk-baslik">
+          <h2 id="soguk-baslik">Soğuk içecekler</h2>
+          <ul class="urunler" role="list">
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/iced-latte.webp" width="800" height="600" alt="Iced latte" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Iced latte</h3><p class="urun__fiyat">140 TL</p></div>
+              <p class="urun__not">Soğuk süt, buz ve üstüne espresso.</p>
+              <p class="urun__kcal">130 kcal</p>
+              <p class="urun__alerjen">Alerjen: Süt</p>
+              <p class="urun__sut"><a href="#sutler">Sütünü seç</a></p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/iced-americano.webp" width="800" height="600" alt="Iced americano" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Iced americano</h3><p class="urun__fiyat">110 TL</p></div>
+              <p class="urun__not">Espresso, soğuk su ve buz.</p>
+              <p class="urun__kcal">10 kcal</p>
+              <p class="urun__alerjen">Alerjen: bildirilen alerjen yok</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/cold-brew.webp" width="800" height="600" alt="Cold brew" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Cold brew</h3><p class="urun__fiyat">130 TL</p></div>
+              <p class="urun__not">Soğuk suda uzun demleme, yumuşak içim.</p>
+              <p class="urun__kcal">10 kcal</p>
+              <p class="urun__alerjen">Alerjen: bildirilen alerjen yok</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/limonata.webp" width="800" height="600" alt="Ev yapımı limonata" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Ev yapımı limonata</h3><p class="urun__fiyat">105 TL</p></div>
+              <p class="urun__not">Taze limon, nane ve buz.</p>
+              <p class="urun__kcal">130 kcal</p>
+              <p class="urun__alerjen">Alerjen: bildirilen alerjen yok</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-bolum" id="atistirmaliklar" aria-labelledby="atistirmaliklar-baslik">
+          <h2 id="atistirmaliklar-baslik">Atıştırmalıklar</h2>
+          <ul class="urunler" role="list">
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/kuruyemis.webp" width="800" height="600" alt="Karışık kuruyemiş" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Karışık kuruyemiş</h3><p class="urun__fiyat">75 TL</p></div>
+              <p class="urun__not">Badem, fındık, kaju ve kuru üzüm.</p>
+              <p class="urun__kcal">270 kcal</p>
+              <p class="urun__alerjen">Alerjen: Sert kabuklu yemiş, Sülfit</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/granola-bar.webp" width="800" height="600" alt="Granola bar" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Granola bar</h3><p class="urun__fiyat">65 TL</p></div>
+              <p class="urun__not">Yulaf, bal ve kuruyemiş.</p>
+              <p class="urun__kcal">210 kcal</p>
+              <p class="urun__alerjen">Alerjen: Gluten, Sert kabuklu yemiş</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/meyve-kasesi.webp" width="800" height="600" alt="Meyve kasesi" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Meyve kasesi</h3><p class="urun__fiyat">110 TL</p></div>
+              <p class="urun__not">Mevsim meyveleri, günlük doğranır.</p>
+              <p class="urun__kcal">120 kcal</p>
+              <p class="urun__alerjen">Alerjen: bildirilen alerjen yok</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/yogurt-granola.webp" width="800" height="600" alt="Yoğurtlu granola" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Yoğurtlu granola</h3><p class="urun__fiyat">125 TL</p></div>
+              <p class="urun__not">Süzme yoğurt, granola, bal ve meyve.</p>
+              <p class="urun__kcal">330 kcal</p>
+              <p class="urun__alerjen">Alerjen: Süt, Gluten, Sert kabuklu yemiş</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-bolum" id="tuzlular" aria-labelledby="tuzlular-baslik">
+          <h2 id="tuzlular-baslik">Tuzlular</h2>
+          <ul class="urunler" role="list">
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/sandvic.webp" width="800" height="600" alt="Sandviç" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Sandviç</h3><p class="urun__fiyat">185 TL</p></div>
+              <p class="urun__not">Ekşi maya ekmek, peynir, domates ve roka.</p>
+              <p class="urun__kcal">420 kcal</p>
+              <p class="urun__alerjen">Alerjen: Gluten, Süt</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/kasarli-tost.webp" width="800" height="600" alt="Kaşarlı tost" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Kaşarlı tost</h3><p class="urun__fiyat">150 TL</p></div>
+              <p class="urun__not">Çıtır ekmek, bol erimiş kaşar.</p>
+              <p class="urun__kcal">460 kcal</p>
+              <p class="urun__alerjen">Alerjen: Gluten, Süt</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/pogaca.webp" width="800" height="600" alt="Peynirli poğaça" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Peynirli poğaça</h3><p class="urun__fiyat">60 TL</p></div>
+              <p class="urun__not">Yumuşak hamur, beyaz peynir ve maydanoz.</p>
+              <p class="urun__kcal">310 kcal</p>
+              <p class="urun__alerjen">Alerjen: Gluten, Süt, Yumurta</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/kis.webp" width="800" height="600" alt="Sebzeli kiş" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Sebzeli kiş</h3><p class="urun__fiyat">140 TL</p></div>
+              <p class="urun__not">Ispanak, mantar ve peynirli dilim.</p>
+              <p class="urun__kcal">380 kcal</p>
+              <p class="urun__alerjen">Alerjen: Gluten, Süt, Yumurta</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-bolum" id="tatlilar" aria-labelledby="tatlilar-baslik">
+          <h2 id="tatlilar-baslik">Tatlılar</h2>
+          <ul class="urunler" role="list">
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/kurabiye.webp" width="800" height="600" alt="Kurabiye" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Kurabiye</h3><p class="urun__fiyat">70 TL</p></div>
+              <p class="urun__not">Damla çikolatalı, kenarı çıtır, içi yumuşak.</p>
+              <p class="urun__kcal">290 kcal</p>
+              <p class="urun__alerjen">Alerjen: Gluten, Süt, Yumurta, Soya</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/kruvasan.webp" width="800" height="600" alt="Kruvasan" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Kruvasan</h3><p class="urun__fiyat">100 TL</p></div>
+              <p class="urun__not">Kat kat, tereyağlı.</p>
+              <p class="urun__kcal">300 kcal</p>
+              <p class="urun__alerjen">Alerjen: Gluten, Süt, Yumurta</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/brownie.webp" width="800" height="600" alt="Brownie" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>Brownie</h3><p class="urun__fiyat">110 TL</p></div>
+              <p class="urun__not">Yoğun çikolatalı, içi nemli.</p>
+              <p class="urun__kcal">400 kcal</p>
+              <p class="urun__alerjen">Alerjen: Gluten, Süt, Yumurta, Soya</p>
+              </div>
+            </li>
+            <li class="urun">
+              <div class="urun__foto"><img src="assets/images/menu/cheesecake.webp" width="800" height="600" alt="San Sebastian cheesecake" loading="lazy" decoding="async"></div>
+              <div class="urun__ic">
+              <div class="urun__bas"><h3>San Sebastian cheesecake</h3><p class="urun__fiyat">170 TL</p></div>
+              <p class="urun__not">Üstü karamelize, ortası akışkan.</p>
+              <p class="urun__kcal">450 kcal</p>
+              <p class="urun__alerjen">Alerjen: Süt, Yumurta, Gluten</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-bolum" id="sutler" aria-labelledby="sutler-baslik">
+          <h2 id="sutler-baslik">Süt seçenekleri</h2>
+          <p>Sütlü içeceklerde sütünü sen seçersin. Siparişte baristaya söylemen yeterli. Mocha ve white mocha'daki krema ile çikolata, seçtiğin sütten bağımsız olarak süt içerir.</p>
+          <ul class="sutler" role="list">
+            <li>
+              <h3>Tam yağlı süt</h3>
+              <p class="urun__not">Standart seçim, en dolgun köpük.</p>
+              <p class="urun__alerjen">Alerjen: Süt</p>
+            </li>
+            <li>
+              <h3>Yağsız süt</h3>
+              <p class="urun__not">Daha hafif içim.</p>
+              <p class="urun__alerjen">Alerjen: Süt</p>
+            </li>
+            <li>
+              <h3>Laktozsuz süt</h3>
+              <p class="urun__not">Laktozu ayrıştırılmış inek sütü. Süt alerjisine uygun değildir.</p>
+              <p class="urun__alerjen">Alerjen: Süt</p>
+            </li>
+            <li>
+              <h3>Protein süt</h3>
+              <p class="urun__not">Proteini artırılmış inek sütü.</p>
+              <p class="urun__alerjen">Alerjen: Süt</p>
+            </li>
+            <li>
+              <h3>Yulaf sütü</h3>
+              <p class="urun__not">Bitkisel, hafif tatlı.</p>
+              <p class="urun__alerjen">Alerjen: Gluten</p>
+            </li>
+            <li>
+              <h3>Badem sütü</h3>
+              <p class="urun__not">Bitkisel, hafif yemişli.</p>
+              <p class="urun__alerjen">Alerjen: Sert kabuklu yemiş</p>
+            </li>
+            <li>
+              <h3>Hindistan cevizi sütü</h3>
+              <p class="urun__not">Bitkisel, belirgin hindistan cevizi aroması.</p>
+              <p class="urun__alerjen">Alerjen: bildirilen alerjen yok</p>
+            </li>
+          </ul>
+        </section>
+        <section class="menu-bolum" id="ekstralar" aria-labelledby="ekstralar-baslik">
+          <h2 id="ekstralar-baslik">Ekstralar</h2>
+          <p>İçeceğine ya da tatlına ekletebilirsin. Fiyatlar bir porsiyon içindir ve ürünün fiyatına eklenir.</p>
+          <ul class="sutler" role="list">
+            <li>
+              <div class="urun__bas"><h3>Krema</h3><p class="urun__fiyat">+25 TL</p></div>
+              <p class="urun__not">Çırpılmış krema, içeceğin üstüne.</p>
+              <p class="urun__kcal">80 kcal</p>
+              <p class="urun__alerjen">Alerjen: Süt</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Ekstra espresso shot</h3><p class="urun__fiyat">+35 TL</p></div>
+              <p class="urun__not">Bir shot daha, daha yoğun kahve.</p>
+              <p class="urun__kcal">5 kcal</p>
+              <p class="urun__alerjen">Alerjen: bildirilen alerjen yok</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Vanilya şurubu</h3><p class="urun__fiyat">+20 TL</p></div>
+              <p class="urun__not">Yumuşak ve tatlı aroma.</p>
+              <p class="urun__kcal">50 kcal</p>
+              <p class="urun__alerjen">Alerjen: bildirilen alerjen yok</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Fındık şurubu</h3><p class="urun__fiyat">+20 TL</p></div>
+              <p class="urun__not">Kavrulmuş fındık aroması.</p>
+              <p class="urun__kcal">50 kcal</p>
+              <p class="urun__alerjen">Alerjen: Sert kabuklu yemiş</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Karamel sosu</h3><p class="urun__fiyat">+20 TL</p></div>
+              <p class="urun__not">Sütlü karamel, içine ya da üstüne.</p>
+              <p class="urun__kcal">55 kcal</p>
+              <p class="urun__alerjen">Alerjen: Süt</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Çikolata sosu</h3><p class="urun__fiyat">+20 TL</p></div>
+              <p class="urun__not">Bitter çikolatalı sos.</p>
+              <p class="urun__kcal">60 kcal</p>
+              <p class="urun__alerjen">Alerjen: Süt, Soya</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Bir top vanilyalı dondurma</h3><p class="urun__fiyat">+40 TL</p></div>
+              <p class="urun__not">Kahvenin ya da brownie&#x27;nin yanına.</p>
+              <p class="urun__kcal">110 kcal</p>
+              <p class="urun__alerjen">Alerjen: Süt, Yumurta</p>
+            </li>
+            <li>
+              <div class="urun__bas"><h3>Bal</h3><p class="urun__fiyat">+15 TL</p></div>
+              <p class="urun__not">Çay, yoğurt ya da meyve için.</p>
+              <p class="urun__kcal">45 kcal</p>
+              <p class="urun__alerjen">Alerjen: bildirilen alerjen yok</p>
+            </li>
+          </ul>
+        </section>
+        <div class="menu-uyari">
+          <h2>Alerjin varsa</h2>
+          <p>Alerjen bilgileri ürünlerin tarifine göredir. Bütün ürünler aynı barda hazırlanır; her üründe eser miktarda süt, gluten, yumurta, yemiş, soya ve susam bulunabilir. Alerjin varsa sipariş vermeden önce baristaya söyle.</p>
+        </div>
+        <p class="menu-not">Kalori değerleri yaklaşıktır; standart tarif ve porsiyona göre hesaplanmıştır. Sütlü içeceklerde tam yağlı süt esas alınır, ekstralar dahil değildir.</p>
+        <p class="menu-not">5 yıldızın varsa filtre kahve, latte, iced latte ya da çaydan biri bizden.</p>
+      </div>
+    </div>
+  </main>
+
+    <!-- ortak:footer:bas -->
+  <footer class="site-alt koyu">
+    <div class="kap">
+      <div class="site-alt__izgara">
+        <div class="site-alt__grup site-alt__marka">
+          <a class="site-alt__logo" href="index.html">
+            <img src="assets/images/base-logo.webp" width="926" height="219" alt="BASE ana sayfa" loading="lazy">
+          </a>
+          <p>BASE, Bandırma'da 7/24 açık bir çalışma kafesi. Sessiz çalışma, görüşme kabinleri, ekip odaları ve kahve molası aynı çatı altında.</p>
+        </div>
+        <nav class="site-alt__grup" aria-labelledby="alt-sayfalar">
+          <h2 class="site-alt__baslik" id="alt-sayfalar">Sayfalar</h2>
+          <ul role="list">
+            <li><a class="site-alt__link" href="index.html">Ana Sayfa</a></li>
+            <li><a class="site-alt__link" href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a class="site-alt__link" href="alanlar.html">Alanlar</a></li>
+            <li><a class="site-alt__link" href="menu.html">Kafe Menüsü</a></li>
+            <li><a class="site-alt__link" href="topluluk.html">Topluluk ve Ekipler</a></li>
+            <li><a class="site-alt__link" href="galeri.html">Galeri</a></li>
+            <li><a class="site-alt__link" href="rezervasyon.html">Rezervasyon</a></li>
+            <li><a class="site-alt__link" href="iletisim.html">İletişim</a></li>
+          </ul>
+        </nav>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">İletişim</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Adres</dt><dd>Paşabayır Mah. Karamel Sok. No: 24, 10200 Bandırma/Balıkesir</dd></div>
+            <div><dt>E-posta</dt><dd><a href="mailto:basecoworkingcafe@gmail.com">basecoworkingcafe@gmail.com</a></dd></div>
+            <div><dt>Telefon</dt><dd><a href="tel:+902660001024">0266 000 10 24</a></dd></div>
+          </dl>
+          <p class="site-alt__not">7/24 açık.</p>
+        </div>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">Sosyal medya</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/basecoworkingcafe/" target="_blank" rel="noopener">@basecoworkingcafe</a></dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="site-alt__telif">© BASE · Bandırma <a class="site-alt__rezum" href="asistan.html">BASE Asistan</a> <a class="site-alt__rezum" href="rezervasyonum.html">Rezervasyonum</a> <a class="site-alt__yasal" href="kvkk.html">KVKK aydınlatma metni</a></p>
+    </div>
+  </footer>
+  <!-- ortak:footer:son -->
+</body>
+</html>

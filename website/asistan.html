@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BASE Asistan</title>
+  <meta name="description" content="BASE Asistan alanları, fiyatları ve kuralları anlatır; kişi sayına ve saatine göre boş yer bulur, istersen yerini ayırır.">
+  <link rel="alternate" hreflang="tr" href="asistan.html">
+  <link rel="alternate" hreflang="en" href="en/assistant.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/damla.js" defer></script>
+  <script src="js/rez-araclar.js" defer></script>
+  <script src="js/asistan.js" defer></script>
+  <meta property="og:title" content="BASE Asistan">
+  <meta property="og:description" content="BASE Asistan alanları, fiyatları ve kuralları anlatır; kişi sayına ve saatine göre boş yer bulur, istersen yerini ayırır.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://base-coworking-five.vercel.app/asistan.html">
+  <meta property="og:image" content="https://base-coworking-five.vercel.app/assets/images/paylasim.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+</head>
+<body>
+  <a class="atla-baglanti" href="#icerik">İçeriğe geç</a>
+
+  <!-- Sayfa hedefi: asistana soru sormak ve önerilen yeri ayırtmak. Masaüstü uygulaması da bu sayfayı açar. -->
+  <!-- ortak:header:bas -->
+  <header class="site-ust">
+    <div class="kap site-ust__ic">
+      <a class="site-ust__logo" href="index.html">
+        <img src="assets/images/base-logo.webp" width="926" height="219" alt="BASE ana sayfa">
+      </a>
+      <button class="menu-dugme" id="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu" hidden>
+        <span class="menu-dugme__simge" aria-hidden="true"></span>
+        <span>Menü</span>
+      </button>
+      <div class="site-ust__panel" id="ana-menu">
+        <nav class="site-menu" aria-label="Ana menü">
+          <ul class="site-menu__liste" role="list">
+            <li><a class="site-menu__link" href="index.html">Ana Sayfa</a></li>
+            <li><a class="site-menu__link" href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a class="site-menu__link" href="alanlar.html">Alanlar</a></li>
+            <li><a class="site-menu__link" href="menu.html">Kafe Menüsü</a></li>
+            <li><a class="site-menu__link" href="topluluk.html">Topluluk ve Ekipler</a></li>
+            <li><a class="site-menu__link" href="galeri.html">Galeri</a></li>
+            <li><a class="site-menu__link" href="rezervasyon.html">Rezervasyon</a></li>
+            <li><a class="site-menu__link" href="iletisim.html">İletişim</a></li>
+          </ul>
+        </nav>
+        <div class="site-ust__eylem">
+          <a class="site-ust__dil" href="en/assistant.html" hreflang="en" lang="en">English</a>
+          <a class="site-ust__cta" href="rezervasyon.html">Rezervasyon Yap</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ortak:header:son -->
+
+  <main id="icerik">
+    <div class="sayfa-bas">
+      <div class="kap">
+        <h1>BASE Asistan</h1>
+        <p class="sayfa-bas__giris">Sorunu yaz ya da ne aradığını anlat. Boş yerlere bakıp sana uygun olanı önerir.</p>
+      </div>
+    </div>
+
+    <div class="bolum rez asistan-bolum">
+      <div class="kap" id="asistan-sayfa">
+        <noscript><p class="form__noscript">Asistan için tarayıcında JavaScript açık olmalı. Yer ayırtmak için <a href="rezervasyon.html">rezervasyon sayfasını</a> kullanabilirsin.</p></noscript>
+      </div>
+    </div>
+  </main>
+
+  <!-- ortak:footer:bas -->
+  <footer class="site-alt koyu">
+    <div class="kap">
+      <div class="site-alt__izgara">
+        <div class="site-alt__grup site-alt__marka">
+          <a class="site-alt__logo" href="index.html">
+            <img src="assets/images/base-logo.webp" width="926" height="219" alt="BASE ana sayfa" loading="lazy">
+          </a>
+          <p>BASE, Bandırma'da 7/24 açık bir çalışma kafesi. Sessiz çalışma, görüşme kabinleri, ekip odaları ve kahve molası aynı çatı altında.</p>
+        </div>
+        <nav class="site-alt__grup" aria-labelledby="alt-sayfalar">
+          <h2 class="site-alt__baslik" id="alt-sayfalar">Sayfalar</h2>
+          <ul role="list">
+            <li><a class="site-alt__link" href="index.html">Ana Sayfa</a></li>
+            <li><a class="site-alt__link" href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a class="site-alt__link" href="alanlar.html">Alanlar</a></li>
+            <li><a class="site-alt__link" href="menu.html">Kafe Menüsü</a></li>
+            <li><a class="site-alt__link" href="topluluk.html">Topluluk ve Ekipler</a></li>
+            <li><a class="site-alt__link" href="galeri.html">Galeri</a></li>
+            <li><a class="site-alt__link" href="rezervasyon.html">Rezervasyon</a></li>
+            <li><a class="site-alt__link" href="iletisim.html">İletişim</a></li>
+          </ul>
+        </nav>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">İletişim</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Adres</dt><dd>Paşabayır Mah. Karamel Sok. No: 24, 10200 Bandırma/Balıkesir</dd></div>
+            <div><dt>E-posta</dt><dd><a href="mailto:basecoworkingcafe@gmail.com">basecoworkingcafe@gmail.com</a></dd></div>
+            <div><dt>Telefon</dt><dd><a href="tel:+902660001024">0266 000 10 24</a></dd></div>
+          </dl>
+          <p class="site-alt__not">7/24 açık.</p>
+        </div>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">Sosyal medya</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/basecoworkingcafe/" target="_blank" rel="noopener">@basecoworkingcafe</a></dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="site-alt__telif">© BASE · Bandırma <a class="site-alt__rezum" href="asistan.html" aria-current="page">BASE Asistan</a> <a class="site-alt__rezum" href="rezervasyonum.html">Rezervasyonum</a> <a class="site-alt__yasal" href="kvkk.html">KVKK aydınlatma metni</a></p>
+    </div>
+  </footer>
+  <!-- ortak:footer:son -->
+</body>
+</html>

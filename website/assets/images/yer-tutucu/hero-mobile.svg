@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <!-- Yer tutucu: H02 istemiyle üretilecek 4:5 mobil hero görseli gelince değiştirilir. -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAD8BF"/>
+      <stop offset="1" stop-color="#D9BC98"/>
+    </linearGradient>
+    <pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="40" height="40" fill="none"/>
+      <line x1="0" y1="0" x2="0" y2="40" stroke="#493125" stroke-opacity="0.06" stroke-width="12"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <rect width="800" height="1000" fill="url(#p)"/>
+  <rect x="30" y="30" width="740" height="940" fill="none" stroke="#493125" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="14 12" rx="20"/>
+  <g font-family="DM Sans, system-ui, sans-serif" fill="#493125" text-anchor="middle">
+    <text x="400" y="480" font-size="44" font-weight="600">Görsel eklenecek</text>
+    <text x="400" y="535" font-size="30">Image to be added · 4:5</text>
+  </g>
+</svg>

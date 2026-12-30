@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim | BASE</title>
+  <meta name="description" content="BASE'e ulaş: 7/24 açık çalışma kafesi, Bandırma. Yer ayırtmak için rezervasyon sayfasını kullan.">
+  <link rel="alternate" hreflang="tr" href="iletisim.html">
+  <link rel="alternate" hreflang="en" href="en/contact.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/damla.js" defer></script>
+  <script src="js/form.js" defer></script>
+  <script src="js/iletisim.js" defer></script>
+  <script src="js/rez-araclar.js" defer></script>
+  <script src="js/asistan.js" defer></script>
+  <meta property="og:title" content="İletişim | BASE">
+  <meta property="og:description" content="BASE'e ulaş: 7/24 açık çalışma kafesi, Bandırma. Yer ayırtmak için rezervasyon sayfasını kullan.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://base-coworking-five.vercel.app/iletisim.html">
+  <meta property="og:image" content="https://base-coworking-five.vercel.app/assets/images/paylasim.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+</head>
+<body>
+  <a class="atla-baglanti" href="#icerik">İçeriğe geç</a>
+
+  <!-- ortak:header:bas -->
+  <header class="site-ust">
+    <div class="kap site-ust__ic">
+      <a class="site-ust__logo" href="index.html">
+        <img src="assets/images/base-logo.webp" width="926" height="219" alt="BASE ana sayfa">
+      </a>
+      <button class="menu-dugme" id="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu" hidden>
+        <span class="menu-dugme__simge" aria-hidden="true"></span>
+        <span>Menü</span>
+      </button>
+      <div class="site-ust__panel" id="ana-menu">
+        <nav class="site-menu" aria-label="Ana menü">
+          <ul class="site-menu__liste" role="list">
+            <li><a class="site-menu__link" href="index.html">Ana Sayfa</a></li>
+            <li><a class="site-menu__link" href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a class="site-menu__link" href="alanlar.html">Alanlar</a></li>
+            <li><a class="site-menu__link" href="menu.html">Kafe Menüsü</a></li>
+            <li><a class="site-menu__link" href="topluluk.html">Topluluk ve Ekipler</a></li>
+            <li><a class="site-menu__link" href="galeri.html">Galeri</a></li>
+            <li><a class="site-menu__link" href="rezervasyon.html">Rezervasyon</a></li>
+            <li><a class="site-menu__link" href="iletisim.html" aria-current="page">İletişim</a></li>
+          </ul>
+        </nav>
+        <div class="site-ust__eylem">
+          <a class="site-ust__dil" href="en/contact.html" hreflang="en" lang="en">English</a>
+          <a class="site-ust__cta" href="rezervasyon.html">Rezervasyon Yap</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ortak:header:son -->
+
+  <main id="icerik">
+    <div class="sayfa-bas">
+      <div class="kap">
+        <h1>İletişim</h1>
+        <p class="sayfa-bas__giris">BASE 7/24 açık. Sorun, öneri ya da ekip etkinliği için bize ulaş; yer ayırtmak için rezervasyon sayfasını kullan.</p>
+      </div>
+    </div>
+
+    <section class="bolum rez" aria-labelledby="mesaj-baslik">
+      <div class="kap">
+        <h2 id="mesaj-baslik">Bize yaz</h2>
+        <noscript><p class="form__noscript">Mesaj göndermek için tarayıcında JavaScript açık olmalı.</p></noscript>
+        <form class="form" id="mesaj-formu" novalidate>
+          <div class="form__ozet" role="status" aria-live="polite"></div>
+
+          <div class="form__alan">
+            <label for="ad">Adın</label>
+            <input id="ad" name="ad" type="text" autocomplete="name" maxlength="80" required aria-describedby="ad-hata">
+            <p class="form__hata" id="ad-hata" hidden></p>
+          </div>
+
+          <div class="form__alan">
+            <label for="email">E-posta</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="email-hata">
+            <p class="form__hata" id="email-hata" hidden></p>
+          </div>
+
+          <div class="form__alan form__alan--genis">
+            <label for="konu">Konu</label>
+            <input id="konu" name="konu" type="text" maxlength="120" required aria-describedby="konu-hata">
+            <p class="form__hata" id="konu-hata" hidden></p>
+          </div>
+
+          <div class="form__alan form__alan--genis">
+            <label for="mesaj">Mesajın</label>
+            <textarea id="mesaj" name="mesaj" rows="6" maxlength="2000" required aria-describedby="mesaj-hata"></textarea>
+            <p class="form__hata" id="mesaj-hata" hidden></p>
+          </div>
+
+          <div class="form__alan form__alan--genis">
+            <div class="form__onay">
+              <input id="kvkk" name="kvkk" type="checkbox" required aria-describedby="kvkk-hata">
+              <label for="kvkk"><a href="kvkk.html">KVKK aydınlatma metnini</a> okudum.</label>
+            </div>
+            <p class="form__hata" id="kvkk-hata" hidden></p>
+          </div>
+
+          <div class="form__bos" aria-hidden="true">
+            <label for="website">Bu alanı boş bırak</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form__eylem form__alan--genis">
+            <button type="submit" class="dugme dugme--ana" disabled>Mesajı gönder</button>
+          </div>
+        </form>
+
+        <section class="rez-onay" id="mesaj-onay" aria-labelledby="mesaj-onay-baslik" hidden>
+          <h2 id="mesaj-onay-baslik" tabindex="-1">Mesajın bize ulaştı.</h2>
+          <p class="rez-onay__kod-satir">Mesaj numaran <strong class="rez-onay__kod" id="mesaj-no"></strong></p>
+          <p>Cevabı, yazdığın e-posta adresine göndereceğiz.</p>
+          <button type="button" class="dugme dugme--ikincil" id="mesaj-yeni">Yeni mesaj yaz</button>
+        </section>
+      </div>
+    </section>
+
+    <section class="bolum iletisim" aria-labelledby="iletisim-baslik">
+      <div class="kap iletisim__ic">
+        <div>
+          <h2 id="iletisim-baslik">Bize ulaş</h2>
+          <dl class="iletisim__liste">
+            <div><dt>Çalışma saatleri</dt><dd>7/24 açık</dd></div>
+            <div><dt>Adres</dt><dd>Paşabayır Mah. Karamel Sok. No: 24, 10200 Bandırma/Balıkesir</dd></div>
+            <div><dt>E-posta</dt><dd><a href="mailto:basecoworkingcafe@gmail.com">basecoworkingcafe@gmail.com</a></dd></div>
+            <div><dt>Telefon</dt><dd><a href="tel:+902660001024">0266 000 10 24</a></dd></div>
+            <div><dt>Sosyal medya</dt><dd>Instagram: <a href="https://www.instagram.com/basecoworkingcafe/" target="_blank" rel="noopener">@basecoworkingcafe</a></dd></div>
+          </dl>
+        </div>
+        <div class="iletisim__cagri">
+          <h2>Yerini ayırt</h2>
+          <p>FOCUS masa, PODS kabin ya da MEET odası: alanını, gününü ve saatini seç.</p>
+          <a class="dugme dugme--ana" href="rezervasyon.html">Rezervasyon Yap</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ortak:footer:bas -->
+  <footer class="site-alt koyu">
+    <div class="kap">
+      <div class="site-alt__izgara">
+        <div class="site-alt__grup site-alt__marka">
+          <a class="site-alt__logo" href="index.html">
+            <img src="assets/images/base-logo.webp" width="926" height="219" alt="BASE ana sayfa" loading="lazy">
+          </a>
+          <p>BASE, Bandırma'da 7/24 açık bir çalışma kafesi. Sessiz çalışma, görüşme kabinleri, ekip odaları ve kahve molası aynı çatı altında.</p>
+        </div>
+        <nav class="site-alt__grup" aria-labelledby="alt-sayfalar">
+          <h2 class="site-alt__baslik" id="alt-sayfalar">Sayfalar</h2>
+          <ul role="list">
+            <li><a class="site-alt__link" href="index.html">Ana Sayfa</a></li>
+            <li><a class="site-alt__link" href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a class="site-alt__link" href="alanlar.html">Alanlar</a></li>
+            <li><a class="site-alt__link" href="menu.html">Kafe Menüsü</a></li>
+            <li><a class="site-alt__link" href="topluluk.html">Topluluk ve Ekipler</a></li>
+            <li><a class="site-alt__link" href="galeri.html">Galeri</a></li>
+            <li><a class="site-alt__link" href="rezervasyon.html">Rezervasyon</a></li>
+            <li><a class="site-alt__link" href="iletisim.html">İletişim</a></li>
+          </ul>
+        </nav>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">İletişim</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Adres</dt><dd>Paşabayır Mah. Karamel Sok. No: 24, 10200 Bandırma/Balıkesir</dd></div>
+            <div><dt>E-posta</dt><dd><a href="mailto:basecoworkingcafe@gmail.com">basecoworkingcafe@gmail.com</a></dd></div>
+            <div><dt>Telefon</dt><dd><a href="tel:+902660001024">0266 000 10 24</a></dd></div>
+          </dl>
+          <p class="site-alt__not">7/24 açık.</p>
+        </div>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">Sosyal medya</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/basecoworkingcafe/" target="_blank" rel="noopener">@basecoworkingcafe</a></dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="site-alt__telif">© BASE · Bandırma <a class="site-alt__rezum" href="asistan.html">BASE Asistan</a> <a class="site-alt__rezum" href="rezervasyonum.html">Rezervasyonum</a> <a class="site-alt__yasal" href="kvkk.html">KVKK aydınlatma metni</a></p>
+    </div>
+  </footer>
+  <!-- ortak:footer:son -->
+</body>
+</html>

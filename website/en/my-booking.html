@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My booking | BASE</title>
+  <meta name="description" content="Open your BASE booking with your code: see the time and your spot on the floor plan, add it to your calendar or cancel it.">
+  <link rel="alternate" hreflang="tr" href="../rezervasyonum.html">
+  <link rel="alternate" hreflang="en" href="my-booking.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/damla.js" defer></script>
+  <script src="../js/form.js" defer></script>
+  <script src="../js/rez-araclar.js" defer></script>
+  <script src="../js/rezervasyonum.js" defer></script>
+  <script src="../js/rez-kroki.js" defer></script>
+  <script src="../js/asistan.js" defer></script>
+  <meta property="og:title" content="My booking | BASE">
+  <meta property="og:description" content="Open your BASE booking with your code: see the time and your spot on the floor plan, add it to your calendar or cancel it.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://base-coworking-five.vercel.app/en/my-booking.html">
+  <meta property="og:image" content="https://base-coworking-five.vercel.app/assets/images/paylasim.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+</head>
+<body>
+  <a class="atla-baglanti" href="#icerik">Skip to content</a>
+
+  <!-- Sayfa hedefi: kod ve e-postayla rezervasyonu görmek, ekibe göndermek ya da iptal etmek. -->
+  <!-- ortak:header:bas -->
+  <header class="site-ust">
+    <div class="kap site-ust__ic">
+      <a class="site-ust__logo" href="index.html">
+        <img src="../assets/images/base-logo.webp" width="926" height="219" alt="BASE home page">
+      </a>
+      <button class="menu-dugme" id="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu" hidden>
+        <span class="menu-dugme__simge" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+      <div class="site-ust__panel" id="ana-menu">
+        <nav class="site-menu" aria-label="Main menu">
+          <ul class="site-menu__liste" role="list">
+            <li><a class="site-menu__link" href="index.html">Home</a></li>
+            <li><a class="site-menu__link" href="about.html">About</a></li>
+            <li><a class="site-menu__link" href="spaces.html">Spaces</a></li>
+            <li><a class="site-menu__link" href="menu.html">Café Menu</a></li>
+            <li><a class="site-menu__link" href="community.html">Community &amp; Teams</a></li>
+            <li><a class="site-menu__link" href="gallery.html">Gallery</a></li>
+            <li><a class="site-menu__link" href="reservation.html">Reservations</a></li>
+            <li><a class="site-menu__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="site-ust__eylem">
+          <a class="site-ust__dil" href="../rezervasyonum.html" hreflang="tr" lang="tr">Türkçe</a>
+          <a class="site-ust__cta" href="reservation.html">Book a Table</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ortak:header:son -->
+
+  <main id="icerik">
+    <div class="sayfa-bas">
+      <div class="kap">
+        <h1>My booking</h1>
+        <p class="sayfa-bas__giris">See your time and your spot on the floor plan, and add it to your calendar. If you cannot come, cancel before it starts.</p>
+      </div>
+    </div>
+
+    <div class="bolum rez">
+      <div class="kap">
+        <noscript><p class="form__noscript">JavaScript must be on in your browser to see your booking.</p></noscript>
+        <section id="rezum-giris" aria-labelledby="rezum-form-baslik">
+          <h2 class="gorsel-gizli" id="rezum-form-baslik">Find your booking</h2>
+          <form class="form" id="rezervasyonum" novalidate>
+            <div class="form__ozet" role="status" aria-live="polite"></div>
+            <div class="form__alan">
+              <label for="kod">Booking code</label>
+              <input id="kod" name="kod" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" required aria-describedby="kod-ipucu kod-hata">
+              <p class="form__ipucu" id="kod-ipucu">It is on your confirmation. Example: BASE-AB12CD</p>
+              <p class="form__hata" id="kod-hata" hidden></p>
+            </div>
+            <div class="form__alan">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="email-ipucu email-hata">
+              <p class="form__ipucu" id="email-ipucu">The address you used for the booking.</p>
+              <p class="form__hata" id="email-hata" hidden></p>
+            </div>
+            <div class="form__bos" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="form__eylem form__alan--genis">
+              <button type="submit" class="dugme dugme--ana" disabled>Find my booking</button>
+            </div>
+            <p class="form__ipucu form__alan--genis">We use these details only to find your booking: <a href="privacy.html">privacy notice</a>.</p>
+          </form>
+        </section>
+
+        <!-- Kayıt ya da ekip bağlantısı açılınca js/rezervasyonum.js doldurur -->
+        <section class="rezum" id="rezum-sonuc" aria-labelledby="rezum-baslik" hidden>
+          <div class="rezum__kart">
+            <h2 id="rezum-baslik" tabindex="-1"></h2>
+            <dl class="rez-onay__detay" id="rezum-detay"></dl>
+            <div class="rezum__yildizlar" id="rezum-yildizlar">
+              <h3>Your stars</h3>
+              <p class="rezum__sira" id="rezum-yildiz-sira" aria-hidden="true"></p>
+              <p id="rezum-sayac"></p>
+              <p class="rezum__hak" id="rezum-hak" hidden></p>
+              <p id="rezum-gelince" hidden></p>
+            </div>
+            <div class="rez-onay__eylem">
+              <button type="button" class="dugme dugme--ana" id="rezum-takvim">Add to calendar</button>
+              <button type="button" class="dugme dugme--ikincil" id="rezum-paylas">Send to your team</button>
+              <button type="button" class="dugme dugme--ikincil" id="rezum-iptal">Cancel booking</button>
+            </div>
+            <p class="rez-onay__bildirim" id="rezum-bildirim" role="status"></p>
+            <p><a href="my-booking.html">Look up a booking code</a></p>
+          </div>
+          <div id="rezum-plan">
+            <h3>Your spot on the plan</h3>
+            <div class="rez-kroki rez-kroki--salt" id="rez-kroki" hidden></div>
+            <p class="rezum__not">Your spot is in the marked area. Ask at the bar which one it is when you arrive.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <dialog class="rezum-pencere" id="rezum-iptal-pencere" aria-labelledby="rezum-pencere-baslik">
+      <h2 id="rezum-pencere-baslik">Cancel your booking?</h2>
+      <p>Your spot opens up for someone else. If you change your mind, you will need to book again.</p>
+      <div class="rez-onay__eylem">
+        <button type="button" class="dugme dugme--ana" data-iptal>Yes, cancel it</button>
+        <button type="button" class="dugme dugme--ikincil" data-vazgec>Keep it</button>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- ortak:footer:bas -->
+  <footer class="site-alt koyu">
+    <div class="kap">
+      <div class="site-alt__izgara">
+        <div class="site-alt__grup site-alt__marka">
+          <a class="site-alt__logo" href="index.html">
+            <img src="../assets/images/base-logo.webp" width="926" height="219" alt="BASE home page" loading="lazy">
+          </a>
+          <p>BASE is a 24/7 work café in Bandırma, Türkiye. Quiet focus, call booths, team rooms and coffee breaks under one roof.</p>
+        </div>
+        <nav class="site-alt__grup" aria-labelledby="alt-sayfalar">
+          <h2 class="site-alt__baslik" id="alt-sayfalar">Pages</h2>
+          <ul role="list">
+            <li><a class="site-alt__link" href="index.html">Home</a></li>
+            <li><a class="site-alt__link" href="about.html">About</a></li>
+            <li><a class="site-alt__link" href="spaces.html">Spaces</a></li>
+            <li><a class="site-alt__link" href="menu.html">Café Menu</a></li>
+            <li><a class="site-alt__link" href="community.html">Community &amp; Teams</a></li>
+            <li><a class="site-alt__link" href="gallery.html">Gallery</a></li>
+            <li><a class="site-alt__link" href="reservation.html">Reservations</a></li>
+            <li><a class="site-alt__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">Contact</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Address</dt><dd>Paşabayır Mah. Karamel Sok. No: 24, 10200 Bandırma/Balıkesir</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:basecoworkingcafe@gmail.com">basecoworkingcafe@gmail.com</a></dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+902660001024">0266 000 10 24</a></dd></div>
+          </dl>
+          <p class="site-alt__not">Open 24/7.</p>
+        </div>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">Social media</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/basecoworkingcafe/" target="_blank" rel="noopener">@basecoworkingcafe</a></dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="site-alt__telif">© BASE · Bandırma <a class="site-alt__rezum" href="assistant.html">BASE Assistant</a> <a class="site-alt__rezum" href="my-booking.html" aria-current="page">My booking</a> <a class="site-alt__yasal" href="privacy.html">Privacy notice</a></p>
+    </div>
+  </footer>
+  <!-- ortak:footer:son -->
+</body>
+</html>

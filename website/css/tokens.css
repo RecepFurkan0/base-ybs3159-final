@@ -1,0 +1,81 @@
+/* BASE tasarım değişkenleri. Değer değişikliği yalnız burada yapılır.
+   Kontrast oranları: docs/design-system.md (py -3 tools/kontrol.py --kontrast) */
+
+:root {
+  /* Marka paleti (logo renkleri) */
+  --renk-espresso: #493125;
+  --renk-karamel: #b7784a;
+  --renk-krem: #ead8bf;
+  --renk-terracotta: #bd7058;
+  --renk-kirik-beyaz: #faf6ef;
+
+  /* v2 koyu tema tonları */
+  --renk-gece: #1a1210;
+  --renk-yuzey: #2a1d17;
+  --renk-derin: #120c0a;
+
+  /* Roller (v2: koyu, sinematik). Oranlar: py -3 tools/kontrol.py --kontrast */
+  --zemin: var(--renk-gece);                 /* sayfa zemini */
+  --zemin-bant: var(--renk-yuzey);           /* vurgulu bölüm bandı, header */
+  --zemin-yuzey: var(--renk-yuzey);          /* kart, alan, dialog */
+  --zemin-koyu: var(--renk-derin);           /* footer, en koyu blok */
+  --metin: var(--renk-krem);                 /* 13,25:1 gece, 11,72:1 yüzey */
+  --metin-ikincil: #b8a189;                  /* 7,47:1 gece, 6,60:1 yüzey */
+  --metin-acik: var(--renk-krem);            /* koyu blok üstü */
+  --dolgu: var(--renk-krem);                 /* ana düğme zemini */
+  --dolgu-metin: var(--renk-gece);           /* ana düğme metni, 13,25:1 */
+  --dolgu-hover: var(--renk-kirik-beyaz);
+  --vurgu: var(--renk-karamel);              /* 5,10:1 gece: metin olarak da kullanılabilir */
+  --vurgu-sicak: var(--renk-terracotta);     /* 4,94:1 gece; yüzeyde yalnız büyük metin/çizgi */
+  --cizgi: color-mix(in srgb, var(--renk-krem) 16%, transparent);
+  --odak: var(--renk-krem);
+
+  /* Tipografi */
+  --font-baslik: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-govde: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Ölçek: 1,25 oranlı, akışkan (360 px → 1200 px) */
+  --yazi-kucuk: 0.875rem;
+  --yazi-govde: 1.0625rem;
+  --yazi-buyuk: clamp(1.1875rem, 1.1rem + 0.35vw, 1.375rem);
+  --yazi-h3: clamp(1.375rem, 1.25rem + 0.6vw, 1.75rem);
+  --yazi-h2: clamp(1.75rem, 1.45rem + 1.4vw, 2.625rem);
+  --yazi-h1: clamp(2.375rem, 1.7rem + 3.2vw, 4.5rem);
+  --satir-govde: 1.6;
+  --satir-baslik: 1.08;
+  --olcu-metin: 66ch;
+
+  /* 8 px tabanlı boşluk */
+  --b-1: 0.5rem;   /* 8 */
+  --b-2: 1rem;     /* 16 */
+  --b-3: 1.5rem;   /* 24 */
+  --b-4: 2rem;     /* 32 */
+  --b-6: 3rem;     /* 48 */
+  --b-8: 4rem;     /* 64 */
+  --b-12: 6rem;    /* 96 */
+  --bolum-dikey: clamp(var(--b-6), 4rem + 4vw, var(--b-12));
+
+  /* Yerleşim */
+  --kap-genislik: 1200px;
+  --kap-kenar: clamp(1rem, 0.5rem + 2.5vw, 2.5rem);
+  --dokunma: 48px;
+
+  /* Biçim: hiyerarşiye göre farklı yarıçap */
+  --r-kucuk: 6px;     /* düğme, alan */
+  --r-orta: 14px;     /* kart, görsel */
+  --r-buyuk: 28px;    /* büyük görsel blok */
+  --golge: 0 1px 0 var(--cizgi), 0 12px 28px -18px rgb(0 0 0 / 0.6);
+
+  /* Hareket */
+  --sure-hizli: 160ms;
+  --egri: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* Kırılımlar (yalnız belge amaçlı; medya sorgularında sayı yazılır)
+     tablet ≥ 640px · masaüstü düzeni ≥ 981px · menü ≥ 1101px */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --sure-hizli: 0ms;
+  }
+}

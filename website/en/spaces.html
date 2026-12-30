@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spaces | BASE</title>
+  <meta name="description" content="Quiet work area, call booths, team rooms and coffee bar at BASE, a 24/7 work café in Bandırma.">
+  <link rel="alternate" hreflang="tr" href="../alanlar.html">
+  <link rel="alternate" hreflang="en" href="spaces.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/damla.js" defer></script>
+  <script src="../js/alanlar-data.js" defer></script>
+  <script src="../js/alanlar.js" defer></script>
+  <script src="../js/rez-araclar.js" defer></script>
+  <script src="../js/asistan.js" defer></script>
+  <meta property="og:title" content="Spaces | BASE">
+  <meta property="og:description" content="Quiet work area, call booths, team rooms and coffee bar at BASE, a 24/7 work café in Bandırma.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://base-coworking-five.vercel.app/en/spaces.html">
+  <meta property="og:image" content="https://base-coworking-five.vercel.app/assets/images/paylasim.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+</head>
+<body>
+  <a class="atla-baglanti" href="#icerik">Skip to content</a>
+
+  <!-- Sayfa hedefi: Show the nine planned space concepts by category. -->
+  <!-- ortak:header:bas -->
+  <header class="site-ust">
+    <div class="kap site-ust__ic">
+      <a class="site-ust__logo" href="index.html">
+        <img src="../assets/images/base-logo.webp" width="926" height="219" alt="BASE home page">
+      </a>
+      <button class="menu-dugme" id="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu" hidden>
+        <span class="menu-dugme__simge" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+      <div class="site-ust__panel" id="ana-menu">
+        <nav class="site-menu" aria-label="Main menu">
+          <ul class="site-menu__liste" role="list">
+            <li><a class="site-menu__link" href="index.html">Home</a></li>
+            <li><a class="site-menu__link" href="about.html">About</a></li>
+            <li><a class="site-menu__link" href="spaces.html" aria-current="page">Spaces</a></li>
+            <li><a class="site-menu__link" href="menu.html">Café Menu</a></li>
+            <li><a class="site-menu__link" href="community.html">Community &amp; Teams</a></li>
+            <li><a class="site-menu__link" href="gallery.html">Gallery</a></li>
+            <li><a class="site-menu__link" href="reservation.html">Reservations</a></li>
+            <li><a class="site-menu__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="site-ust__eylem">
+          <a class="site-ust__dil" href="../alanlar.html" hreflang="tr" lang="tr">Türkçe</a>
+          <a class="site-ust__cta" href="reservation.html">Book a Table</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ortak:header:son -->
+
+  <main id="icerik">
+    <div class="sayfa-bas">
+      <div class="kap">
+        <h1>Spaces</h1>
+        <p class="sayfa-bas__giris">BASE has four kinds of space: FOCUS for quiet individual study, PODS booths for calls and focus, MEET rooms for team and project work, and REFRESH for breaks and coffee.</p>
+      </div>
+    </div>
+
+    <section class="bolum alanlar" aria-labelledby="alanlar-baslik">
+      <div class="kap">
+        <h2 class="gorsel-gizli" id="alanlar-baslik">List of spaces</h2>
+        <div class="filtre" role="group" aria-label="Filter by category" hidden>
+          <button type="button" class="filtre__dugme" data-filtre="TUMU" aria-pressed="true">All</button>
+          <button type="button" class="filtre__dugme" data-filtre="FOCUS" aria-pressed="false">FOCUS</button>
+          <button type="button" class="filtre__dugme" data-filtre="PODS" aria-pressed="false">PODS</button>
+          <button type="button" class="filtre__dugme" data-filtre="MEET" aria-pressed="false">MEET</button>
+          <button type="button" class="filtre__dugme" data-filtre="REFRESH" aria-pressed="false">REFRESH</button>
+        </div>
+        <p class="filtre__durum" id="filtre-durum" aria-live="polite" data-sablon="Showing {n} spaces"></p>
+
+        <ul class="alan-listesi" role="list">
+          <!-- alanlar:kartlar:bas -->
+          <li>
+            <article class="alan-kart" id="alan-g02" data-kategori="FOCUS" aria-labelledby="kart-g02">
+              <img src="../assets/images/alanlar/g02-focus-masa.webp" width="1200" height="900" alt="Rows of single desks divided by felt screens, with chairs and glass meeting rooms behind" loading="lazy" decoding="async">
+              <div class="alan-kart__govde">
+                <p class="alan-kart__ust"><span class="alan-kart__kategori">FOCUS</span></p>
+                <h3 id="kart-g02">FOCUS desks</h3>
+                <p>A quiet work area for 100, with powered desks.</p>
+                <p class="alan-kart__fiyat">80 TL / person, 6-hour slot</p>
+                <button type="button" class="alan-kart__ac" data-id="g02" hidden>View space<span class="gorsel-gizli">: FOCUS desks</span></button>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="alan-kart" id="alan-g01" data-kategori="PODS" aria-labelledby="kart-g01">
+              <img src="../assets/images/alanlar/g01-focus-kabin.webp" width="1200" height="900" alt="A closed single-person oak booth with a glass door: caramel felt walls, a desk, an open laptop, a black lamp and a chair inside, with a row of matching booths beside it" loading="lazy" decoding="async">
+              <div class="alan-kart__govde">
+                <p class="alan-kart__ust"><span class="alan-kart__kategori">PODS</span></p>
+                <h3 id="kart-g01">PODS call booth</h3>
+                <p>A closed single-person booth, booked by the hour.</p>
+                <p class="alan-kart__fiyat">60 TL / hour</p>
+                <button type="button" class="alan-kart__ac" data-id="g01" hidden>View space<span class="gorsel-gizli">: PODS call booth</span></button>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="alan-kart" id="alan-g04" data-kategori="MEET" aria-labelledby="kart-g04">
+              <img src="../assets/images/alanlar/g04-meet-ikili.webp" width="1200" height="900" alt="Compact table for two with closed laptops on it" loading="lazy" decoding="async">
+              <div class="alan-kart__govde">
+                <p class="alan-kart__ust"><span class="alan-kart__kategori">MEET</span></p>
+                <h3 id="kart-g04">MEET room for 2</h3>
+                <p>A small room for a study partner or a one-to-one meeting.</p>
+                <p class="alan-kart__fiyat">120 TL / hour</p>
+                <button type="button" class="alan-kart__ac" data-id="g04" hidden>View space<span class="gorsel-gizli">: MEET room for 2</span></button>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="alan-kart" id="alan-g05" data-kategori="MEET" aria-labelledby="kart-g05">
+              <img src="../assets/images/alanlar/g05-meet-oda.webp" width="1200" height="900" alt="Small glass meeting room with a walnut table, chairs and a blank screen" loading="lazy" decoding="async">
+              <div class="alan-kart__govde">
+                <p class="alan-kart__ust"><span class="alan-kart__kategori">MEET</span></p>
+                <h3 id="kart-g05">MEET room for 4</h3>
+                <p>A glass room for small teams.</p>
+                <p class="alan-kart__fiyat">200 TL / hour</p>
+                <button type="button" class="alan-kart__ac" data-id="g05" hidden>View space<span class="gorsel-gizli">: MEET room for 4</span></button>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="alan-kart" id="alan-g06" data-kategori="MEET" aria-labelledby="kart-g06">
+              <img src="../assets/images/alanlar/g06-meet-sunum.webp" width="1200" height="900" alt="Team table facing a blank presentation screen" loading="lazy" decoding="async">
+              <div class="alan-kart__govde">
+                <p class="alan-kart__ust"><span class="alan-kart__kategori">MEET</span></p>
+                <h3 id="kart-g06">MEET rooms for 8 and 12</h3>
+                <p>Meetings and presentation rehearsals at a table with a screen.</p>
+                <p class="alan-kart__fiyat">Room for 8 320 TL, room for 12 450 TL / hour</p>
+                <button type="button" class="alan-kart__ac" data-id="g06" hidden>View space<span class="gorsel-gizli">: MEET rooms for 8 and 12</span></button>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="alan-kart" id="alan-g07" data-kategori="REFRESH" aria-labelledby="kart-g07">
+              <img src="../assets/images/alanlar/g07-refresh-bar.webp" width="1200" height="900" alt="Coffee bar with an espresso machine, a pastry case and the BASE logo wall, a barista making coffee at the counter" loading="lazy" decoding="async">
+              <div class="alan-kart__govde">
+                <p class="alan-kart__ust"><span class="alan-kart__kategori">REFRESH</span></p>
+                <h3 id="kart-g07">Coffee bar</h3>
+                <p>A bar for coffee between work sessions.</p>
+                <p class="alan-kart__fiyat">From 40 TL</p>
+                <button type="button" class="alan-kart__ac" data-id="g07" hidden>View space<span class="gorsel-gizli">: Coffee bar</span></button>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="alan-kart" id="alan-g08" data-kategori="REFRESH" aria-labelledby="kart-g08">
+              <img src="../assets/images/alanlar/g08-refresh-mola.webp" width="1200" height="900" alt="Comfortable shared break table with plants and daylight" loading="lazy" decoding="async">
+              <div class="alan-kart__govde">
+                <p class="alan-kart__ust"><span class="alan-kart__kategori">REFRESH</span></p>
+                <h3 id="kart-g08">Shared break area</h3>
+                <p>A daylit shared table for taking a break.</p>
+                <button type="button" class="alan-kart__ac" data-id="g08" hidden>View space<span class="gorsel-gizli">: Shared break area</span></button>
+              </div>
+            </article>
+          </li>
+          <!-- alanlar:kartlar:son -->
+        </ul>
+      </div>
+    </section>
+
+    <section class="bolum bolum--bant" id="menu" aria-labelledby="menu-baslik">
+      <div class="kap">
+        <h2 id="menu-baslik">Coffee bar menu</h2>
+        <p>No booking needed; order at the bar. With 5 stars, a drink is on us.</p>
+        <dl class="menu-listesi">
+          <!-- menu:ogeler:bas -->
+            <div><dt>Filter coffee</dt><dd>85 TL</dd></div>
+            <div><dt>Latte</dt><dd>125 TL</dd></div>
+            <div><dt>Iced latte</dt><dd>140 TL</dd></div>
+            <div><dt>Tea</dt><dd>40 TL</dd></div>
+            <div><dt>Sandwich</dt><dd>185 TL</dd></div>
+            <div><dt>Cookie</dt><dd>70 TL</dd></div>
+          <!-- menu:ogeler:son -->
+        </dl>
+        <p><a href="menu.html">See the full menu with photos</a></p>
+      </div>
+    </section>
+
+    <dialog class="alan-dialog" id="alan-dialog" aria-labelledby="alan-dialog-baslik">
+      <div class="alan-dialog__ic">
+        <button type="button" class="alan-dialog__kapat" data-kapat>Close</button>
+        <div class="alan-dialog__sahne">
+          <img class="alan-dialog__gorsel" src="../assets/images/yer-tutucu/konsept-4x3.svg" width="1200" height="900" alt="">
+          <div class="alan-3d" data-3d hidden></div>
+        </div>
+        <div class="alan-3d__arac" data-3d-arac role="toolbar" aria-label="3D preview controls" hidden>
+          <div class="alan-3d__grup" role="group" aria-label="View">
+            <button type="button" class="alan-3d__dugme" data-gorunum="3d" aria-pressed="true">3D model</button>
+            <button type="button" class="alan-3d__dugme" data-gorunum="foto" aria-pressed="false">Photo</button>
+          </div>
+          <div class="alan-3d__grup">
+            <button type="button" class="alan-3d__dugme" data-dondur aria-pressed="true">Rotate</button>
+            <button type="button" class="alan-3d__dugme" data-durdur aria-pressed="false">Stop</button>
+          </div>
+          <p class="alan-3d__ipucu">Drag to turn, pinch or scroll to zoom.</p>
+        </div>
+        <p class="alan-kart__ust"><span class="alan-kart__kategori" data-alan="kategori"></span></p>
+        <h2 id="alan-dialog-baslik" data-alan="ad"></h2>
+        <p data-alan="aciklama"></p>
+        <p class="alan-kart__fiyat" data-alan="fiyat"></p>
+        <p class="alan-dialog__not">Open 24/7. You can book your spot on the reservations page.</p>
+        <a class="dugme dugme--ana" href="reservation.html">Book this space</a>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- ortak:footer:bas -->
+  <footer class="site-alt koyu">
+    <div class="kap">
+      <div class="site-alt__izgara">
+        <div class="site-alt__grup site-alt__marka">
+          <a class="site-alt__logo" href="index.html">
+            <img src="../assets/images/base-logo.webp" width="926" height="219" alt="BASE home page" loading="lazy">
+          </a>
+          <p>BASE is a 24/7 work café in Bandırma, Türkiye. Quiet focus, call booths, team rooms and coffee breaks under one roof.</p>
+        </div>
+        <nav class="site-alt__grup" aria-labelledby="alt-sayfalar">
+          <h2 class="site-alt__baslik" id="alt-sayfalar">Pages</h2>
+          <ul role="list">
+            <li><a class="site-alt__link" href="index.html">Home</a></li>
+            <li><a class="site-alt__link" href="about.html">About</a></li>
+            <li><a class="site-alt__link" href="spaces.html">Spaces</a></li>
+            <li><a class="site-alt__link" href="menu.html">Café Menu</a></li>
+            <li><a class="site-alt__link" href="community.html">Community &amp; Teams</a></li>
+            <li><a class="site-alt__link" href="gallery.html">Gallery</a></li>
+            <li><a class="site-alt__link" href="reservation.html">Reservations</a></li>
+            <li><a class="site-alt__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">Contact</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Address</dt><dd>Paşabayır Mah. Karamel Sok. No: 24, 10200 Bandırma/Balıkesir</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:basecoworkingcafe@gmail.com">basecoworkingcafe@gmail.com</a></dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+902660001024">0266 000 10 24</a></dd></div>
+          </dl>
+          <p class="site-alt__not">Open 24/7.</p>
+        </div>
+        <div class="site-alt__grup">
+          <h2 class="site-alt__baslik">Social media</h2>
+          <dl class="site-alt__iletisim">
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/basecoworkingcafe/" target="_blank" rel="noopener">@basecoworkingcafe</a></dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="site-alt__telif">© BASE · Bandırma <a class="site-alt__rezum" href="assistant.html">BASE Assistant</a> <a class="site-alt__rezum" href="my-booking.html">My booking</a> <a class="site-alt__yasal" href="privacy.html">Privacy notice</a></p>
+    </div>
+  </footer>
+  <!-- ortak:footer:son -->
+</body>
+</html>
