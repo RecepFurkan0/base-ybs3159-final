@@ -1,0 +1,80 @@
+/* Ekran hareketleri (Furkan, 2026-12-20). Hepsi kısa, veriyi okutmaya yarar; "hareketi azalt" ayarında ve baskıda hiçbiri çalışmaz. */
+.menu { position: relative; }
+.menu__iz { position: absolute; inset: 0 0 auto; z-index: 0; border-radius: var(--r-kucuk); background: var(--menu-secili); pointer-events: none; }
+.menu__iz ~ * a[aria-current="page"] { background: transparent; }
+.kpi { position: relative; }
+.acilis { position: fixed; inset: 0; z-index: 100; display: grid; place-content: center; justify-items: center; gap: var(--b-2); background: var(--menu-zemin); pointer-events: none; }
+.acilis img { width: min(300px, 60vw); height: auto; filter: brightness(0) invert(0.9) sepia(0.35) saturate(1.3); }
+.acilis i { width: min(300px, 60vw); height: 3px; border-radius: 2px; background: var(--renk-karamel); }
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .menu__iz { transition: transform 0.42s cubic-bezier(0.3, 1.25, 0.5, 1), height 0.3s ease; }
+  .menu__rozet { animation: hareket-rozet 0.6s cubic-bezier(0.3, 1.6, 0.5, 1); }
+
+  /* Ekran girişi */
+  .icerik__baslik > * { animation: hareket-baslik 0.4s ease-out backwards; }
+  .icerik__baslik > p { animation-delay: 0.06s; }
+  .kpi { animation: hareket-yuksel 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
+  .kpi:nth-child(2) { animation-delay: 0.06s; }
+  .kpi:nth-child(3) { animation-delay: 0.12s; }
+  .kpi:nth-child(4) { animation-delay: 0.18s; }
+  .kpi:nth-child(5) { animation-delay: 0.24s; }
+  .kpi:nth-child(n + 6) { animation-delay: 0.3s; }
+
+  /* Kartın üstünde imleci izleyen ışık */
+  .kpi::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(180px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--renk-karamel) 22%, transparent), transparent 75%); opacity: 0; transition: opacity 0.25s ease; pointer-events: none; }
+  @media (hover: hover) {
+    .kpi:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgb(42 29 23 / 0.12); border-color: var(--renk-karamel); }
+    .kpi:hover::after { opacity: 1; }
+  }
+
+  /* Grafikler ekrana girince çizilir: .hareketli sınıfını hareket.ts ekler, betik çalışmazsa grafik olduğu gibi görünür */
+  .hareketli .grafik { animation: hareket-yuksel 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+  .hareketli .grafik .pg-ciz { animation: hareket-ciz 1.1s cubic-bezier(0.4, 0, 0.2, 1) 0.15s backwards; }
+  .hareketli .grafik :is(.cubuklar__yol > i, .yatay__yol > i, .kohort__cubuk > i) { transform-origin: left; animation: hareket-uza 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s backwards; }
+  .hareketli .grafik .cubuklar__yol > i[data-eksi] { transform-origin: right; }
+  .hareketli .grafik :is(.cubuklar, .yatay) > li:nth-child(2) i { animation-delay: 0.21s; }
+  .hareketli .grafik :is(.cubuklar, .yatay) > li:nth-child(3) i { animation-delay: 0.27s; }
+  .hareketli .grafik :is(.cubuklar, .yatay) > li:nth-child(4) i { animation-delay: 0.33s; }
+  .hareketli .grafik :is(.cubuklar, .yatay) > li:nth-child(5) i { animation-delay: 0.39s; }
+  .hareketli .grafik :is(.cubuklar, .yatay) > li:nth-child(n + 6) i { animation-delay: 0.45s; }
+  .hareketli .grafik .cubuk { transform-origin: bottom; animation: hareket-buyu 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) calc(0.1s + var(--sira, 0) * 35ms) backwards; }
+  .hareketli .grafik .cubuk--eksi { transform-origin: top; }
+  .hareketli .grafik .cubuk__deger { animation: hareket-belir 0.3s ease 0.7s backwards; }
+  .hareketli .grafik .kucuk-grafik__cubuklar i { transform-origin: bottom; animation: hareket-buyu 0.5s ease-out 0.2s backwards; }
+  .hareketli .grafik .isi__hucre { animation: hareket-belir 0.35s ease calc(var(--sira, 0) * 18ms) backwards; }
+  .hareketli .grafik .kohort tbody tr { animation: hareket-belir 0.4s ease backwards; }
+  .hareketli .grafik .rfm3b__cubuk { animation: hareket-yukselt 0.9s cubic-bezier(0.2, 0.9, 0.3, 1.1) calc(0.2s + var(--sira, 0) * 30ms) backwards; }
+  /* Kutu beklemeden gelir; yalnız içindeki çizimler bekler. Yavaş bilgisayarda boş sayfa kalmasın */
+  .hareketli .grafik:not([data-gorundu]) .grafik__alan *, .hareketli .grafik:not([data-gorundu]) :is(.kohort__cubuk, .cubuklar__yol) > i { animation-play-state: paused; }
+
+  /* Filtre değişince çubuklar yeni değere kayar */
+  .cubuklar__yol > i, .yatay__yol > i { transition: width 0.5s cubic-bezier(0.2, 0.7, 0.2, 1), left 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .cubuk { transition: height 0.5s cubic-bezier(0.2, 0.7, 0.2, 1), bottom 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+
+  /* Pencereler ve düğmeler */
+  .modal[open] { animation: hareket-pencere 0.28s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .modal--yan[open] { animation-name: hareket-panel; animation-duration: 0.32s; }
+  .modal[open]::backdrop { animation: hareket-belir 0.25s ease; }
+  .dugme { transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease; }
+  .dugme:active { transform: scale(0.97); }
+  .basari:not(:empty) { animation: hareket-baslik 0.35s ease-out; }
+
+  .acilis { animation: hareket-perde 0.55s cubic-bezier(0.7, 0, 0.2, 1) 1.15s forwards; }
+  .acilis img { animation: hareket-logo 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+  .acilis i { transform-origin: left; animation: hareket-uza 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.3s backwards; }
+}
+@media print { .acilis { display: none; } }
+
+@keyframes hareket-yuksel { from { opacity: 0; transform: translateY(14px); } }
+@keyframes hareket-baslik { from { opacity: 0; transform: translateX(-8px); } }
+@keyframes hareket-belir { from { opacity: 0; } }
+@keyframes hareket-uza { from { transform: scaleX(0); } }
+@keyframes hareket-buyu { from { transform: scaleY(0); } }
+@keyframes hareket-yukselt { from { transform: scaleZ(0); } }
+@keyframes hareket-ciz { from { clip-path: inset(-10px 100% -10px -10px); } to { clip-path: inset(-10px -10px -10px -10px); } }
+@keyframes hareket-rozet { from { transform: scale(0.4); } }
+@keyframes hareket-pencere { from { opacity: 0; transform: translateY(16px) scale(0.97); } }
+@keyframes hareket-panel { from { transform: translateX(100%); } }
+@keyframes hareket-logo { from { opacity: 0; transform: translateY(10px) scale(0.94); } }
+@keyframes hareket-perde { to { transform: translateY(-100%); } }

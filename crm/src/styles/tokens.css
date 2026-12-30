@@ -1,0 +1,124 @@
+/* BASE CRM tasarım değişkenleri. Tema (Furkan, 2026-12-15): sitenin renkleriyle uyumlu; panel açık kahve/krem tonları, menü koyu kahve (#2a1d17, sitenin yüzey rengi), düğmeler espresso, grafikler karamel tonları. Okunabilirlik öncelikli: yazı çok koyu kahve. Durum renkleri ayrı kalır. Renk, yazı ve ölçü değeri yalnız burada yazılır.
+   Marka renkleri sitedekiyle aynıdır (website/css/tokens.css).
+   Kurallar: docs/tasarim-sistemi.md · Kontrast denetimi: npm run kontrast */
+:root {
+  /* Marka */
+  --renk-espresso: #493125;
+  --renk-karamel: #b7784a;
+  --renk-krem: #ead8bf;
+  --renk-terracotta: #bd7058;
+  --renk-kirik-beyaz: #faf6ef;
+
+  /* Yüzey ve metin */
+  --zemin: #f6f0e7;
+  --yuzey: #fffdfa;
+  --yuzey-vurgu: #f5ede1;
+  --metin: #1f1612;
+  --metin-ikincil: #4e3a2e;
+  --metin-devre-disi: #5c4638;
+  --baglanti: #6b4429;
+  --cizgi: #e6d9c6;
+  --alan-cizgi: #8f735c;
+  --odak: #6b4429;
+
+  /* Menü */
+  --menu-zemin: #2a1d17;
+  --menu-metin: #f3e6d3;
+  --menu-ustunde: #3a2820;
+  --menu-secili: #493125;
+
+  /* Düğme */
+  --dugme-zemin: #493125;
+  --dugme-ustunde: #2f2019;
+  --dugme-metin: #fffbf5;
+
+  /* Durum: yalnız durum anlatır, grafik serisi olarak kullanılmaz */
+  --notr: #4e3a2e;
+  --notr-zemin: #efe3d1;
+  --olumlu: #2f5d3a;
+  --olumlu-zemin: #e3eede;
+  --uyari: #6f4a00;
+  --uyari-zemin: #f8e8c4;
+  --olumsuz: #8c2f22;
+  --olumsuz-zemin: #f7e0da;
+
+  /* Grafik serileri: tek seride 1; ikiden çok grup renkle değil ayrı çubukla anlatılır */
+  --seri-1: #7a4d2e;
+  --seri-2: #a8693d;
+  /* Seçili dönemin dışındaki aylar (Genel Bakış aylık trend): seri-1in soluk hâli */
+  --seri-soluk: #d4b89a;
+  /* Sıralı adımlar (huni, kohort): açıktan koyuya tek renk */
+  --adim-1: #e6cfb0;
+  --adim-2: #cf9f74;
+  --adim-3: #a8693d;
+  --adim-4: #6b4429;
+  --grafik-izgara: #e6d6c0;
+
+  /* Kat Planı: gece planı zemini; dolu yer ışık gibi yanar */
+  --kat-zemin: #f3e9da;
+  --kat-cizgi: #8f735c;
+  --kat-metin: #1f1612;
+  --kat-isik: #7a4d2e;
+  --kat-isik-ustunde: #5c3a22;
+  --kat-isik-metin: #ffffff;
+  /* Kroki: krem ahşap zemin, espresso duvar; dolu yer yanık turuncu */
+  --kroki-zemin: #f1e2c8;
+  --kroki-parke-cizgi: #e2cfae;
+  --kroki-oda: #faf3e6;
+  --kroki-ahsap: #b7784a;
+  --kroki-sandalye: #fffaf2;
+  --kroki-cizgi: #6b5546;
+  --kroki-duvar: #493125;
+  --kroki-dolu: #7a4d2e;
+  --kroki-dolu-metin: #ffffff;
+  --kroki-bitki: #6e6e6e;
+  --kroki-bar: #bd7058;
+  /* 3B kafedeki kişi renkleri; sahne.ts ile aynı */
+  --kisi-ogrenci: #2f6f73;
+  --kisi-calisan: #4a2f63;
+
+  /* Kart zemini: açık kahve krem */
+  /* RFM segmentleri (Analitik): koyudan açığa kahve tonları, risk segmentleri kiremit ve koyu kırmızı.
+     1–3, 9 ve 10 koyu zemindir, üstündeki yazı açık renk olur. */
+  --rfm-1: #493125; /* Şampiyonlar */
+  --rfm-2: #6b4429; /* Sadık müşteriler */
+  --rfm-3: #8a5a35; /* Potansiyel sadıklar */
+  --rfm-4: #b7784a; /* Yeni müşteriler */
+  --rfm-5: #cf9f74; /* Umut vadeden */
+  --rfm-6: #e6cfb0; /* İlgi bekliyor */
+  --rfm-7: #ddd0bf; /* Uyumak üzere */
+  --rfm-8: #c7b8a6; /* Uykuda */
+  --rfm-9: #a8553f; /* Risk altında */
+  --rfm-10: #8c2f22; /* Kaybetmemeliyiz */
+  --rfm-koyu-metin: #fffbf5;
+  --kart-krem: #fffdfa;
+  --kart-krem-cizgi: #e6d9c6;
+
+  /* Müşteriler > Yıldızlar (Furkan, 2026-12-15): sarı yıldız (dolu ve boş) */
+  --yildiz: #f2b705;
+  --yildiz-kenar: #8a6400;
+
+  /* Yazı */
+  --font-baslik: "Bricolage Grotesque", system-ui, "Segoe UI", sans-serif;
+  --font-govde: "DM Sans", system-ui, "Segoe UI", sans-serif;
+  --yazi-kucuk: 0.875rem;
+  --yazi-govde: 1rem;
+  --yazi-ara: 1.125rem;
+  --yazi-h2: 1.25rem;
+  --yazi-h1: 1.5rem;
+  --yazi-kpi: 1.625rem;
+
+  /* Boşluk: 8 px tabanlı, yarım adım yalnız yakın metinler için */
+  --b-yarim: 0.25rem;
+  --b-1: 0.5rem;
+  --b-2: 1rem;
+  --b-3: 1.5rem;
+  --b-4: 2rem;
+
+  /* Biçim: düğme ve alan küçük, kart ve pencere orta yarıçap */
+  --r-kucuk: 6px;
+  --r-orta: 10px;
+  --r-hap: 99px;
+  --dokunma: 44px;
+  --menu-genislik: 15.5rem;
+}
